@@ -11,3 +11,6 @@ marketing/
 *.mp3
 *.wav
 *.docx
+
+# Songwriter portfolio: local-only staging (recovered artwork/lyrics for songs not yet approved for the public site)
+songwriter-staging/

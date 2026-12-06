@@ -7,6 +7,7 @@ const NAV = [
   { href: '/apps.html', label: 'Apps', page: 'apps' },
   { href: '/books.html', label: 'Books', page: 'books' },
   { href: '/records.html', label: 'Records', page: 'records' },
+  { href: '/songwriter.html', label: 'Songwriter', page: 'songwriter' },
   { href: '/short-films.html', label: 'Short Films', page: 'short-films' },
   { href: '/shop.html', label: 'Shop', page: 'shop' },
   { href: '/about.html', label: 'About Kimberly', page: 'about' },
@@ -109,6 +110,7 @@ export function renderFooter() {
           <a href="/apps.html">Apps</a>
           <a href="/books.html">Books</a>
           <a href="/records.html">Records</a>
+          <a href="/songwriter.html">Songwriter</a>
           <a href="/short-films.html">Short Films</a>
           <a href="/shop.html">Shop</a>
           <a href="${site.etsyShop.url}" target="_blank" rel="noopener noreferrer">Etsy ↗</a>

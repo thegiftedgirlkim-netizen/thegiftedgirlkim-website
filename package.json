@@ -6,10 +6,13 @@
   "description": "Official website for The Gifted Girl Kim LLC",
   "scripts": {
     "dev": "node scripts/generate-support-pages.mjs && vite",
-    "build": "node scripts/generate-support-pages.mjs && vite build",
+    "build": "node scripts/generate-support-pages.mjs && node scripts/validate-songwriter-catalog.mjs && vite build",
+    "validate-songwriter": "node scripts/validate-songwriter-catalog.mjs",
     "preview": "vite preview",
     "sync-assets": "node scripts/sync-assets.mjs",
-    "generate-support-pages": "node scripts/generate-support-pages.mjs"
+    "generate-support-pages": "node scripts/generate-support-pages.mjs",
+    "songwriter:promote": "node scripts/songwriter-promote.mjs",
+    "songwriter:review": "node songwriter-staging/review/server.mjs"
   },
   "devDependencies": {
     "vite": "^6.3.5"

@@ -124,6 +124,7 @@ ${TAIL('/src/js/app-marketing-page.js')}`;
     ['/apps.html', 'weekly', '0.9'],
     ['/books.html', 'monthly', '0.8'],
     ['/records.html', 'monthly', '0.8'],
+    ['/songwriter.html', 'monthly', '0.8'],
     ['/short-films.html', 'monthly', '0.8'],
     ['/shop.html', 'monthly', '0.7'],
     ['/about.html', 'monthly', '0.8'],

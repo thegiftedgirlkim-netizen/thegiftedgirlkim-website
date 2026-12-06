@@ -1,0 +1,1841 @@
+{
+  "_readme": "Songwriter Portfolio catalog (public snapshot: published songs only). Songs are added and approved locally, then published. A credit, ASCAP Work ID, ISRC, lyrics or full-length audio is shown only when its value is present AND its flag under \"verified\" is true. See docs/ADD_SONG.md.",
+  "profile": {
+    "songwriter": "Kimberly Haggy",
+    "recordingArtist": "MOOD 411",
+    "label": "GGK Records",
+    "publisher": "GGK 411 MUSIC PUBLISHING (ASCAP)",
+    "business": "The Gifted Girl Kim LLC",
+    "contactEmail": "ggkrecords@gmail.com",
+    "catalogLabel": "Growing Multi-Genre Songwriting Catalog",
+    "catalogIntro": "Explore a growing catalog of original compositions spanning country, pop, rock, Christian praise and worship, hip-hop, and inspirational music. Browse by genre, listen to full-length recordings, review lyrics and verified songwriting credits, and inquire about song placement opportunities."
+  },
+  "genres": [
+    {
+      "id": "christian-worship",
+      "label": "Christian / Praise & Worship",
+      "short": "Praise & Worship"
+    },
+    {
+      "id": "country",
+      "label": "Country",
+      "short": "Country"
+    },
+    {
+      "id": "rock",
+      "label": "Rock",
+      "short": "Rock"
+    },
+    {
+      "id": "pop",
+      "label": "Pop",
+      "short": "Pop"
+    },
+    {
+      "id": "rap-hip-hop",
+      "label": "Rap / Hip-Hop",
+      "short": "Rap / Hip-Hop"
+    },
+    {
+      "id": "inspirational",
+      "label": "Inspirational",
+      "short": "Inspirational"
+    },
+    {
+      "id": "folk",
+      "label": "Folk",
+      "short": "Folk",
+      "showWhenEmpty": false
+    },
+    {
+      "id": "rnb",
+      "label": "R&B",
+      "short": "R&B",
+      "showWhenEmpty": false
+    }
+  ],
+  "songs": [
+    {
+      "id": "blessed-be-god",
+      "status": "published",
+      "featured": true,
+      "order": 1,
+      "title": "Blessed Be God",
+      "genre": "christian-worship",
+      "alsoGenres": [
+        "rock"
+      ],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/blessed-be-god.jpg",
+        "alt": "Album artwork for Blessed Be God by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": "https://open.spotify.com/track/2fDGy8O2fkncaf6PcnFm1N",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/track/2fDGy8O2fkncaf6PcnFm1N",
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/c11bc91e/trk_mw4dl3t2um9765.mp3",
+        "format": "mp3",
+        "durationSec": 247,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": "[Intro]\n\nCan you hear that thunder rolling?\nCan you feel it in the ground?\nWhen the Lord of Heaven rises,\nEvery mountain's coming down!\n\n[Verse 1]\n\nLong ago through the wilderness,\nGod led His people through the sand.\nWhen the road was dry and broken,\nHe was there with a mighty hand.\n\nThe earth shook beneath His glory,\nHeaven opened up with rain.\nThrough the desert, through the darkness,\nHe gave His people strength again.\n\n[Pre-Chorus]\n\nAnd that same God is moving,\nHe's the same God here today!\nWhen the weight of life comes crashing,\nHe's the One who makes a way!\n\n[Chorus]\n\nTHE EARTH SHOOK! THE HEAVENS ROARED!\nTHE GOD OF GLORY IS STILL OUR LORD!\nHE GIVES US STRENGTH, HE MAKES US STAND!\nBLESSED BE GOD, WITH LIFTED HANDS!\n\nTHROUGH THE FIRE! THROUGH THE RAIN!\nHE WALKS BESIDE US THROUGH THE PAIN!\nLET EVERY HEART ACROSS THIS LAND\nRISE UP AND SHOUT, BLESSED BE GOD!\n\n[Verse 2]\n\nThere's a mother praying at midnight,\nTrying hard to make ends meet.\nThere's a man who lost his whole world,\nFalling down upon his knees.\n\nThere's a child who's feeling forgotten,\nThere's a soul who's lost its way.\nBut the God who walked the wilderness\nStill hears the broken when they pray.\n\n[Pre-Chorus]\n\nWhen the road ahead is lonely,\nWhen the night won't turn to day,\nThere's a strength beyond our understanding,\nAnd a hope that lights the way!\n\n[Chorus]\n\nTHE EARTH SHOOK! THE HEAVENS ROARED!\nTHE GOD OF GLORY IS STILL OUR LORD!\nHE GIVES US STRENGTH, HE MAKES US STAND!\nBLESSED BE GOD, WITH LIFTED HANDS!\n\nTHROUGH THE FIRE! THROUGH THE RAIN!\nHE WALKS BESIDE US THROUGH THE PAIN!\nLET EVERY HEART ACROSS THIS LAND\nRISE UP AND SHOUT, BLESSED BE GOD!\n\n[Bridge]\n\nHe was there in the wilderness,\nHe was there when the waters rose.\nHe's the strength inside the weary,\nHe's the peace the broken know.\n\n[Choir Call and Response]\n\nLEAD SINGER: Who gives strength to the weary?\nCHOIR: OUR GOD DOES!\n\nLEAD SINGER: Who walks through the valley?\nCHOIR: OUR GOD DOES!\n\nLEAD SINGER: Who holds us through the thunder?\nCHOIR: OUR GOD DOES!\n\nLEAD SINGER: Then let the whole world hear us!\nALL: BLESSED BE GOD!\n\n[Final Chorus]\n\nTHE EARTH SHOOK! THE HEAVENS ROARED!\nTHE GOD OF GLORY IS STILL OUR LORD!\nFROM THE WILDERNESS TO WHERE WE STAND,\nWE'RE STILL HELD BY HIS MIGHTY HAND!\n\nTHROUGH THE FIRE! THROUGH THE RAIN!\nHIS LOVE WILL NEVER FADE AWAY!\nLET EVERY VOICE ACROSS THIS LAND\nRISE UP AND SHOUT, BLESSED BE GOD!\n\n[Outro]\n\nBlessed be God...\nBlessed be God...\nFrom the wilderness to today...\nBlessed be God!",
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": "940736803",
+      "ascapStatus": "registered",
+      "isrc": null,
+      "verified": {
+        "credits": true,
+        "ascapWorkId": true,
+        "isrc": false,
+        "lyrics": true,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "your-words",
+      "status": "published",
+      "featured": true,
+      "order": 5,
+      "title": "Your Words",
+      "genre": "pop",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/your-words.jpg",
+        "alt": "Album artwork for Your Words by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/4c53b0f8/trk_mw5wdsbhhgezjl.mp3",
+        "format": "mp3",
+        "durationSec": 247,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": "[Verse 1]\n\nYou promised me eternity,\nBut love, I think you lied.\nI keep searching for the feeling,\nBut I think your love has died.\n\nI go on about my day,\nMaking everyone think I'm okay.\nBut underneath this smile I wear,\nThere's a broken heart hiding there.\n\n[Pre-Chorus]\n\nTruth be known, I'm starting to feel\nLike you're throwing stones.\nEvery little thing I ask of you\nLeaves me feeling more alone.\n\n[Chorus]\n\nYour words, they cut like knives,\nBreaking pieces of my life.\nYou promised forever, you promised the truth,\nNow I'm standing here questioning you.\n\nYour words, they echo in my mind,\nLeaving all our love behind.\nYou said eternity was ours to hold,\nBut forever shouldn't feel this cold.\n\n[Verse 2]\n\nLittle things I ask of you\nTurn into a major task.\nLeaving me feeling worthless,\nLike yesterday's forgotten trash.\n\nMy heart continues to shatter,\nWhile you act like nothing's wrong.\nI'm trying hard to hold us together,\nBut I've been breaking all along.\n\n[Pre-Chorus]\n\nWell, what, your biggest fear?\nThat I'm the wrong girl to mess with?\nBaby, I'm the goddess of this crop,\nI've survived more than you could imagine.&#32;\n\n[Chorus]\n\nYour words, they cut like knives,\nBreaking pieces of my life.\nYou promised forever, you promised the truth,\nNow I'm standing here questioning you.\n\nYour words, they echo in my mind,\nLeaving all our love behind.\nYou said eternity was ours to hold,\nBut forever shouldn't feel this cold.\n\n[Bridge]\n\nIt was years of abuse,\nCome on, what's your excuse?\nLove is a two-way street,\nBut this heart refuses to be beat.\n\nDo the words \"I do\"\nMean anything to you?\nOr were they just promises\nYou never meant to see through?\n\n[Final Chorus]\n\nYour words don't own me anymore,\nI'm not the girl I was before.\nYou can throw your stones,\nYou can watch me fall,\nBut I'll rise again through it all.\n\nYour words once brought me to my knees,\nNow I'm finding the strength in me.\nYou promised eternity,\nBut here's what I finally see...\n\n[Outro]\n\nOne thing I know,\nMy love was always true.\nI meant every word of forever...\n\nDid you?",
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": null,
+      "ascapStatus": "awaiting-registration-review",
+      "isrc": "QTAF52623640",
+      "verified": {
+        "credits": true,
+        "ascapWorkId": false,
+        "isrc": true,
+        "lyrics": true,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "a-little-faith-a-little-prayer",
+      "status": "published",
+      "featured": true,
+      "order": 10,
+      "title": "A Little Faith, A Little Prayer",
+      "genre": "country",
+      "alsoGenres": [
+        "pop"
+      ],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/a-little-faith-a-little-prayer.jpg",
+        "alt": "Album artwork for A Little Faith, A Little Prayer by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/71776680/trk_mw4dl07oll66g9.mp3",
+        "format": "mp3",
+        "durationSec": 180,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": null,
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": "940736991",
+      "ascapStatus": "registered",
+      "isrc": null,
+      "verified": {
+        "credits": true,
+        "ascapWorkId": true,
+        "isrc": false,
+        "lyrics": false,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "a-cowboys-way",
+      "status": "published",
+      "featured": false,
+      "order": 11,
+      "title": "A Cowboy's Way",
+      "genre": "country",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/a-cowboys-way.jpg",
+        "alt": "Album artwork for A Cowboy's Way by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/1e313afb/trk_mw4dkv8im41g8p.mp3",
+        "format": "mp3",
+        "durationSec": 247,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": null,
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": "940736963",
+      "ascapStatus": "registered",
+      "isrc": null,
+      "verified": {
+        "credits": true,
+        "ascapWorkId": true,
+        "isrc": false,
+        "lyrics": false,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "all-she-did-was-love-you",
+      "status": "published",
+      "featured": false,
+      "order": 13,
+      "title": "All She Did Was Love You",
+      "genre": "rap-hip-hop",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/all-she-did-was-love-you.jpg",
+        "alt": "Album artwork for All She Did Was Love You by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/b3d07e73/trk_mwgz60j47eqpdl.mp3",
+        "format": "mp3",
+        "durationSec": 308,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": "You know what's funny?\n\nEverybody says they love their momma.\n\nEverybody says they'd do anything for her.\n\nBut when it's time to actually SHOW UP?\n\nWhere have you been?\n\nI've been here my whole life.\n\nAnd I'm tired of watching her wait for people who don't come.\n\nTired of watching her make excuses for people who don't call.\n\nYou know what?\n\nSome things need to be said.\n\nSo listen.\n\nI been here since day one, never packed up and ran,\n\nPut my dreams on the shelf, did the best that I can.\n\nWhile you're living your lives, going wherever you please,\n\nI'm the one staying home when she's needing some peace.\n\nI gave up my freedom, gave up pieces of time,\n\nWatched the years keep rolling while I'm holding the line.\n\nAnd don't get it twisted, I don't regret what I've done,\n\nI'd do it again, every battle, every one.\n\n'Cause that's my momma, she's my blood and my heart,\n\nAnd I'll stand right beside her till this world falls apart.\n\nBut where are her sons when she's needing a hand?\n\nYou got time for the world but not the woman who gave you a chance?\n\nYou got phones in your pockets, got cars in your drive,\n\nBut you can't spare an hour just to see she's alright?\n\nYou don't need to bring flowers, don't need money or fame,\n\nJust show up at her doorway and remember her name!\n\nAnd every time I see her looking down at that phone,\n\nWondering why her own children leave her feeling alone...\n\nI bite back the anger, but the truth's breaking through—\n\nHow can you ignore someone who loves you?\n\nALL SHE DID WAS LOVE YOU!\n\nWHAT DID SHE EVER DO TO YOU?\n\nSHE GAVE YOU HER HEART,\n\nAND YOU TORE IT IN TWO!\n\nI'M STILL HERE, I'M STILL STANDING,\n\nDOING WHAT YOU WON'T DO!\n\nAND ALL SHE EVER DID,\n\nALL SHE EVER DID WAS LOVE YOU!\n\nYOU DON'T CALL, YOU DON'T COME,\n\nYOU DON'T SEE WHAT YOU PUT HER THROUGH!\n\nSHE AIN'T ASKING FOR THE WORLD,\n\nSHE'S JUST ASKING FOR YOU!\n\nNow let's talk about the one who came back around,\n\nYears went by, then somehow you were finally found.\n\nThanksgiving, Christmas, the calls and the texts,\n\nShe was smiling again, wondering what would come next.\n\nYou don't understand what that meant to her heart,\n\nAfter all of those years spent living apart.\n\nShe wasn't asking for presents, wasn't asking for gold,\n\nJust a chance to know the son she'd loved from long ago.\n\nThen somebody you loved passed away, what a terrible blow,\n\nAnd she reached out with compassion, just to let you know—\n\n\"I'm sorry for your loss, and I love you so much.\"\n\nA few simple words filled with a mother's touch.\n\nAnd then what?\n\nSILENCE.\n\nNot a call, not a word.\n\nAnd I watched her sit wondering if her message was heard.\n\nI know grief can be heavy, I know people withdraw,\n\nBut she wasn't your enemy, so what was this for?\n\nShe wasn't demanding, wasn't asking you to choose,\n\nShe just wanted to love you, and now she's confused.\n\nYou got your own life, I understand that part,\n\nBut how hard is a message when you're holding her heart?\n\nALL SHE DID WAS LOVE YOU!\n\nWHAT DID SHE EVER DO TO YOU?\n\nSHE GAVE YOU HER HEART,\n\nAND YOU TORE IT IN TWO!\n\nI'M STILL HERE, I'M STILL STANDING,\n\nDOING WHAT YOU WON'T DO!\n\nAND ALL SHE EVER DID,\n\nALL SHE EVER DID WAS LOVE YOU!\n\nSHE AIN'T GETTING ANY YOUNGER,\n\nAND YOU KNOW THAT IT'S TRUE!\n\nONE DAY YOU'LL WISH YOU HAD MORE TIME,\n\nBUT THAT CHOICE IS UP TO YOU!\n\nI'm not looking for a medal, I don't need a crown,\n\nBut I'm tired of being the one who never lets her down.\n\nI'm the daughter who stayed, the one taking the calls,\n\nThe one holding it together when the whole world falls.\n\nAnd you call that a choice? Yeah, it was, and I'd choose it again,\n\nBut why does loving our momma fall on one of her kids?\n\nYou got birthdays, holidays, fifty-two weeks in a year,\n\nAnd you act like your momma just disappeared.\n\nYou can scroll through your phone, you can post, you can share,\n\nYou can tell the whole world how much you care.\n\nBut a post ain't a visit and a like ain't a hug,\n\nAnd a heart on a screen ain't the same thing as love!\n\nYou wanna know what love is? It's SHOWING UP!\n\nWhen you're worn to the bone but you still don't give up!\n\nIt's a glass of cold water, it's a seat by her side,\n\nIt's the ordinary moments that you can't get back in life.\n\nAnd she defends you still! That's what breaks me the most!\n\nMakes excuses for people who barely come close!\n\nSays, \"They're probably busy,\" with that look in her eyes,\n\nWhile I'm standing beside her knowing how often she cries.\n\nBUT WHAT ABOUT ME? DID YOU EVER STOP TO THINK?\n\nABOUT THE DREAMS I LET GO, THE YEARS GONE IN A BLINK?\n\nDID YOU EVER STOP AND WONDER WHY I NEVER WALKED AWAY?\n\nWHY I'M STILL RIGHT HERE, AFTER ALL THESE YEARS, TODAY?\n\nI GAVE UP LOVE! YEAH, I GAVE UP THAT CHANCE!\n\nA FUTURE WITH SOMEBODY, MY OWN KIND OF ROMANCE!\n\n'CAUSE MOMMA COULDN'T AFFORD TO LIVE OUT ON HER OWN,\n\nAND I COULDN'T JUST LEAVE HER TO FACE THAT WORLD ALONE!\n\nSO I STAYED! I MADE A CHOICE! I PUT MY LIFE ON HOLD!\n\nAND I WATCHED THE YEARS GO BY AS WE BOTH GOT OLD!\n\nYOU BUILT YOUR OWN LIVES, AND I WAS HAPPY FOR YOU,\n\nBUT DID YOU EVER STOP TO THINK WHAT YOUR SISTER WENT THROUGH?\n\nFORTY-NINE YEARS OLD, STILL SINGLE—EVER WONDERED WHY?\n\nDID THAT QUESTION EVER CROSS YOUR MIND AS THE YEARS WENT BY?\n\nDID YOU EVER THINK, \"SHE'S ALWAYS THERE, BUT WHAT DID SHE GIVE UP?\"\n\nOR DID YOU JUST ASSUME THAT SHE COULD HANDLE ALL THAT STUFF?\n\nI COULD'VE CHASED MY DREAMS, COULD'VE MADE ANOTHER PLAN,\n\nBUT LOVE IS MORE THAN WORDS, AND I HOPE YOU UNDERSTAND!\n\nAND NO, I DON'T REGRET IT, NOT A SINGLE DAY I STAYED,\n\nBUT I WONDER IF YOU REALIZE THE SACRIFICES THAT I MADE!\n\nI DIDN'T STOP WANTING LOVE! I JUST PUT HER NEEDS ABOVE MINE!\n\nAND YOU NEVER SAW THE YEARS I LEFT BEHIND!\n\nSO DON'T YOU DARE THINK THIS WAS EASY TO DO—\n\nI GAVE UP PART OF MY FUTURE...\n\nAND I NEVER ASKED THAT OF YOU!\n\nYou know what really hurts?\n\nShe doesn't hate you.\n\nShe doesn't sit around wishing bad things on you.\n\nShe just misses you.\n\nShe still loves you.\n\nEven when you don't answer.\n\nEven when you don't come around.\n\nAnd I'm the one who sees what that silence does to her.\n\nAnd here's something else...\n\nI love her enough to stay.\n\nBut sometimes I wish somebody had loved us enough to help.\n\nNot with money.\n\nNot with gifts.\n\nJust with their time.\n\nOne day that phone is gonna ring,\n\nAnd there won't be a voice on the other end.\n\nOne day you'll want one more Thanksgiving,\n\nOne more Christmas, one more chance to begin.\n\nYou'll remember the times when you could've come by,\n\nWhen you could've said \"Momma\" and looked in her eyes.\n\nAnd the years you thought endless will feel painfully short,\n\nWhen you're standing there wishing for one minute more.\n\nI don't want you to hurt, I don't want you ashamed,\n\nI just want you to show her that her love wasn't in vain.\n\nI'm not trying to start wars, I'm trying to make you see,\n\nShe's getting older while you're living like you've got eternity.\n\nAnd I've been here my whole life, made sacrifices, that's true,\n\nBut I shouldn't have to beg you to love your momma too.\n\nI can't give her back the years, can't turn back the clock,\n\nCan't make you walk through that door, can't make you knock.\n\nBut I can tell you one thing, and you know that it's true—\n\nTHE WOMAN YOU KEEP FORGETTING NEVER STOPPED LOVING YOU!\n\nALL SHE DID WAS LOVE YOU!\n\nWHAT DID SHE EVER DO TO YOU?\n\nSHE GAVE YOU HER HEART,\n\nAND YOU TORE IT IN TWO!\n\nI'M STILL HERE, I'M STILL STANDING,\n\nAND I'LL KEEP SEEING HER THROUGH!\n\nBUT DON'T YOU DARE FORGET\n\nTHAT SHE'S YOUR MOMMA TOO!\n\nSHE AIN'T ASKING FOR YOUR MONEY,\n\nSHE AIN'T ASKING YOU TO CHOOSE!\n\nJUST PICK UP THAT PHONE!\n\nTHAT'S ALL YOU GOTTA DO!\n\nALL SHE DID WAS LOVE YOU!\n\nALL SHE EVER DID WAS LOVE YOU!\n\nAnd Momma...\n\nIf you ever hear this...\n\nI hope you know something.\n\nYou never had to earn my love.\n\nYou never had to ask me to stay.\n\nI'm here because you're worth it.\n\nAnd to anyone who needs to hear this...\n\nShe's still here.\n\nYou still have time.\n\nDon't wait until all you've got left is a photograph.\n\n*(Piano fades. Silence.)*",
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": null,
+      "ascapStatus": "awaiting-registration-review",
+      "isrc": "QTAF52625799",
+      "verified": {
+        "credits": true,
+        "ascapWorkId": false,
+        "isrc": true,
+        "lyrics": true,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "am-i-my-brothers-keeper",
+      "status": "published",
+      "featured": false,
+      "order": 14,
+      "title": "Am I My Brother's Keeper (Genesis 4)",
+      "registeredTitle": "AM I MY BROTHER'S KEEPER (GENESIS 4)",
+      "genre": "christian-worship",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/am-i-my-brothers-keeper.jpg",
+        "alt": "Album artwork for Am I My Brother's Keeper (Genesis 4) by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/cdbf82e9/trk_mwyivxk78a0lh9.mp3",
+        "format": "mp3",
+        "durationSec": 246,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": "[Intro]\n(Spoken softly over the organ)\nOutside the garden… life went on.\nTwo brothers. Two altars.\nAnd one choice that changed the world forever…\n\n[Verse 1]\nAdam knew Eve, and she bore her first son,\nNamed him Cain, saying, \"Look what the Lord has done.\"\nThen came Abel, a keeper of the sheep,\nWhile Cain worked the soil where the roots ran deep.\nIn the process of time, they brought an offering near—\nCain brought the fruit of the ground right here,\nBut Abel brought the firstborn, the best of his flock,\nLaid his heart on the altar upon the rock.\n\n[Pre-Chorus]\nThe Lord looked with favor on Abel’s sacrifice,\nBut Cain’s heart grew heavy, cold as ice.\nHis face fell down, and anger took hold—\nAnd the Lord spoke a warning to his soul:\n\n[Chorus]\nLead: Why is your face so downcast today?\nChoir: (If you do what is right, won’t you find a way?)\nLead: Sin is crouching right outside your door!\nChoir: (It wants to rule you, don’t let it take control!)\nLead & Choir:\nOh, Lord, have mercy on a jealous heart,\nBefore pride and anger tear a soul apart!\nWhen the blood cries out from the ground below—\nLead: Am I my brother’s keeper?\nChoir: (Yes, Lord, we know!)\n\n[Verse 2]\nCain called his brother out into the field,\nLet bitterness harden what love could have healed.\nHe rose up against him and struck Abel down,\nAnd innocent blood soaked into the ground.\nThen the voice of the Almighty thundered from above:\n\"Where is Abel, your brother, the one you should love?\"\nCain answered back with a lie on his tongue:\n\"I don’t know—am I the keeper of the younger one?\"\n\n[Chorus]\nLead: What have you done? Hear the cry from the clay!\nChoir: (Your brother’s blood is calling out today!)\nLead: Sin was crouching right outside your door!\nChoir: (It wanted to rule you, and it took control!)\nLead & Choir:\nOh, Lord, have mercy on a jealous heart,\nBefore pride and anger tear a soul apart!\nWhen the blood cries out from the ground below—\nLead: Am I my brother’s keeper?\nChoir: (Yes, Lord, we know!)\n\n[Bridge]\n(Music strips to organ, bass, and handclaps)\nDriven out east to the land of Nod,\nWalking away from the face of God.\n\"My punishment is more than I can bear!\"\nYet even in judgment, God’s mercy was there—\nHe put a mark on Cain so no man would slay,\nGrace still speaking in a fallen day!\n(Full band and strings swell back in)\nAnd when darkness spread through the generations on,\nGod gave Eve another son!\nNamed him Seth, to carry the promise forward—\nAnd men began to call upon the name of the Lord!\n\n[Vamp / Choir Climax]\nChoir: Call upon the name!\nLead: (Call upon the name of the Lord!)\nChoir: Call upon the name!\nLead: (Even in a broken world!)\nChoir: Sin is at the door, we gotta rule over it!\nLead: (Give us strength, Lord!)\nChoir: I am my brother’s keeper!\nLead: (Yes I am! Yes I am!)\n\n[Outro]\nChoir: Men began to call upon the name…\nOf the Lord!\n\n[Fade Out]",
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": null,
+      "ascapStatus": "awaiting-registration-review",
+      "isrc": "QTAFD2620263",
+      "verified": {
+        "credits": true,
+        "ascapWorkId": false,
+        "isrc": true,
+        "lyrics": true,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "believe-it-attract-it-receive-it",
+      "status": "published",
+      "featured": false,
+      "order": 15,
+      "title": "Believe It, Attract It, Receive It",
+      "genre": "pop",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/believe-it-attract-it-receive-it.jpg",
+        "alt": "Album artwork for Believe It, Attract It, Receive It by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/c996ba97/trk_mx19p4hy55d8u2.mp3",
+        "format": "mp3",
+        "durationSec": 278,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": "[Spoken Intro]\nI am ready to receive.\nMy past does not define my future.\nThis is my time.\n\n[Verse 1]\nI've spent too many years just getting by,\nWorking every day, watching time fly.\nAlways giving more than I received,\nNow it's time to live the life I dreamed.\nI'm letting go of yesterday,\nNo longer standing in my own way.\nEvery little seed that I have sown\nIs growing into something of its own.\n\n[Pre-Chorus]\nI can feel it in the air,\nNew beginnings everywhere.\nNo more living life in fear,\nThis is my moment, this is my year!\n\n[Chorus]\nBelieve it, attract it, receive it,\nDream it, embrace it, achieve it!\nEverything is coming my way,\nBigger blessings every day.\nMoney's flowing, doors swing wide,\nLook at the fire I feel inside.\nI am worthy, I am free,\nGood things are finding their way to me.\nBelieve it, attract it, receive it,\nDeep in my heart, I believe it!\n\n[Verse 2]\nI welcome wealth into my life,\nLeaving behind the worry and strife.\nMy ideas have value, my dreams have worth,\nI'm making my own mark on this earth.\nI see my family living free,\nBuilding a lasting legacy.\nNo more counting every dime,\nFinancial freedom will be mine.\n\n[Pre-Chorus]\nI can feel it in the air,\nNew beginnings everywhere.\nNo more living life in fear,\nThis is my moment, this is my year!\n\n[Chorus]\n(Repeat Chorus)\n\n[Bridge]\n(Spoken) I attract new opportunities. I welcome abundance. I release negative energy.\n(Sung, building power)\nI don't have to chase what isn't mine,\nI'll keep moving forward, one day at a time.\nEvery setback taught me how to grow,\nThere's so much more than what I know!\nI thank God for the blessings here,\nAnd every opportunity drawing near.\nWith faith in my heart and fire in my soul,\nI'm getting closer to every goal!\n\n[Final Chorus]\nBelieve it, attract it, receive it,\nDream it, embrace it, achieve it!\nEverything is coming my way,\nBigger blessings every day.\nAbundance, happiness, and peace,\nA life where fear begins to cease.\nI believe in what I do,\nI'm turning all my dreams into something true.\nBelieve it, attract it, receive it,\nDeep in my heart, I believe it!\n\n[Post-Chorus / Manifestation Chant]\nI believe it! (I believe it!)\nI attract it! (I attract it!)\nI receive it! (I receive it!)\nI welcome wealth! I welcome love!\nI welcome blessings from above!\nI choose success! I choose to grow!\nI'm ready for blessings to overflow!\n\n[Outro]\n(Spoken softly)\nI am grateful for what I have.\nI trust the journey.\nAnd I am ready for what comes next.\n(Soft female vocal)\nBelieve it. Attract it. Receive it.\n(Shimmering chimes and gentle chord fade out)",
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": null,
+      "ascapStatus": "awaiting-registration-review",
+      "isrc": "QTAFE2610201",
+      "verified": {
+        "credits": true,
+        "ascapWorkId": false,
+        "isrc": true,
+        "lyrics": true,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "dads-girl",
+      "status": "published",
+      "featured": false,
+      "order": 16,
+      "title": "Dad's Girl",
+      "genre": "country",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/dads-girl.jpg",
+        "alt": "Album artwork for Dad's Girl by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/51c3f73a/trk_mwh7uqfmyjg1i5.mp3",
+        "format": "mp3",
+        "durationSec": 246,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": null,
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": null,
+      "ascapStatus": "awaiting-registration-review",
+      "isrc": "QTAF52682653",
+      "verified": {
+        "credits": true,
+        "ascapWorkId": false,
+        "isrc": true,
+        "lyrics": false,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "dive-bar-dj",
+      "status": "published",
+      "featured": false,
+      "order": 17,
+      "title": "Dive Bar DJ",
+      "genre": "country",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/dive-bar-dj.jpg",
+        "alt": "Album artwork for Dive Bar DJ by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/e14ce52c/trk_mwslxcc2rponrn.mp3",
+        "format": "mp3",
+        "durationSec": 278,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": "Well, I never worked in radio,\nNever had a show to play.\nBut give me forty dollars and a jukebox,\nAnd I could DJ all damn day!\n\n[Verse 1]\nBack in my twenties at the local bar,\nI wasn't chasing boys or wishing on stars.\nHad three little darts and a whole lot of time,\nA cold drink waiting and some friends of mine.\n\nThe crowd was older, they had their own sound,\nSame kind of music every time I came around.\nNow I respected those folks, but here's the thing,\nThat wasn't the music I wanted to sing!\n\n[Pre-Chorus]\nSo I'd reach in my pocket with a mischievous grin,\nWalk up to that jukebox and feed the money in.\nForty dollars later, let the good times begin,\nIf I was throwing darts, I was picking the spins!\n\n[Chorus]\nI was the Dive Bar DJ!\nForty dollars just to have it my way!\nNo microphone, no fancy stage,\nJust a jukebox playing what I wanted played!\n\nThree darts flying, music turned up high,\nDidn't need permission, didn't need to ask why!\nThey could have their barstools, I had songs to play,\nI was the queen of the jukebox,\nThe Dive Bar DJ!\n\n[Verse 2]\nI'd line up my songs before the first round,\nMaking sure my music was the only sound.\nWhile the regulars wondered what happened to theirs,\nI'd be aiming at the bullseye without a care.\n\nI didn't need a booth or a radio show,\nJust a stack of good songs and somewhere to throw.\nThey might've had the years, they might've had the say,\nBut forty bucks bought me the soundtrack that day!\n\n[Pre-Chorus]\nEvery time I walked in, I knew just what to do,\nHead straight to that jukebox before somebody new.\nI wasn't trying to start a musical war,\nI just wanted my favorites while I worked on my score!\n\n[Chorus]\nI was the Dive Bar DJ!\nForty dollars just to have it my way!\nNo microphone, no fancy stage,\nJust a jukebox playing what I wanted played!\n\nThree darts flying, music turned up high,\nDidn't need permission, didn't need to ask why!\nThey could have their barstools, I had songs to play,\nI was the queen of the jukebox,\nThe Dive Bar DJ!\n\n[Bridge]\nNow some folks pay for a concert,\nSome folks pay for a show.\nMe? I paid forty dollars\nSo I could hear my music while I throw!\n\nAnd I didn't want the spotlight,\nDidn't need my name in lights.\nJust give me that dartboard,\nAnd let me own the music for the night!\n\n[Verse 3]\nThose twenty-something nights are years behind,\nBut I can still hear that jukebox in my mind.\nThe laughter, the darts, the songs in the air,\nAnd that younger version of me without a care.\n\nI never made a dime from a song I played,\nMatter of fact, I was the one who paid!\nBut I had my own playlist before playlists were the way,\nAnd nobody could tell me I wasn't the DJ!\n\n[Final Chorus]\nI was the Dive Bar DJ!\nForty dollars just to have it my way!\nNo microphone, no fancy stage,\nJust a jukebox playing what I wanted played!\n\nThree darts flying, music turned up high,\nI was living my twenties one song at a time!\nNo record deal, no radio play,\nBut I ran that little bar in my own sweet way!\n\nYeah, I was the queen of the jukebox,\nAnd nobody took that away!\n\nI WAS THE DIVE BAR DJ!",
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": null,
+      "ascapStatus": "awaiting-registration-review",
+      "isrc": "QTAFA2686946",
+      "verified": {
+        "credits": true,
+        "ascapWorkId": false,
+        "isrc": true,
+        "lyrics": true,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "do-you",
+      "status": "published",
+      "featured": false,
+      "order": 18,
+      "title": "Do You?",
+      "registeredTitle": "DO YOU?",
+      "genre": "rap-hip-hop",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/do-you.jpg",
+        "alt": "Album artwork for Do You? by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/bffe4643/trk_mwgz69e936u2v5.mp3",
+        "format": "mp3",
+        "durationSec": 247,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": "Do you?\n\nDo you accept Jesus as your Lord and personal Savior?\n\nThat's what they ask.\n\nBut I've got another question...\n\nDo you love like He taught you?\n\n[Verse 1]\n\nDo you accept Jesus as your Lord and personal Savior?\n\nThey say if you don't, then you won't go to Heaven.\n\nI'm here to tell you, accepting Jesus and God\n\nIs the right thing to do, let me tell you why.\n\nBut everybody's pointing fingers, everybody's keeping score,\n\nActing like they know who's getting through Heaven's door.\n\nI believe Heaven sees the love inside of you,\n\nIf you've loved in your life, that love is part of you.\n\nEveryone out there judging, acting like they know,\n\nWho's worthy of forgiveness, who's got somewhere to go.\n\nBut Jesus taught compassion, not a heart that's full of hate,\n\nSo before you judge another, better check your own mistakes.\n\n[Chorus]\n\nDO YOU? DO YOU?\n\nLove your neighbor like you're supposed to?\n\nDO YOU? DO YOU?\n\nHelp somebody when they're going through?\n\nDO YOU? DO YOU?\n\nShow compassion when they disagree with you?\n\nYou can preach it, you can quote it,\n\nBut the question is...\n\nDO YOU?\n\n[Verse 2]\n\nMatthew seven, verses one through five,\n\nGot a message for the people living judgmental lives.\n\n\"Judge not, that ye be not judged.\"\n\nThose are Bible words, not something I made up!\n\n\"For with what judgment ye judge, ye shall be judged.\"\n\nSo why are we throwing stones instead of showing love?\n\nYou see a stranger struggling, do you lend a helping hand?\n\nOr turn your back because they don't believe the way you planned?\n\nListen, be a good person, love thy neighbor,\n\nDo good deeds, don't push hate, show some favor.\n\nEverybody's got a story, everybody's got a past,\n\nNobody walks this earth knowing how long their life will last.\n\nYou can wear a golden cross, you can shout His holy name,\n\nBut if your heart is filled with hatred, something needs to change.\n\n[Chorus]\n\nDO YOU? DO YOU?\n\nLove your neighbor like you're supposed to?\n\nDO YOU? DO YOU?\n\nHelp somebody when they're going through?\n\nDO YOU? DO YOU?\n\nShow compassion when they disagree with you?\n\nYou can preach it, you can quote it,\n\nBut the question is...\n\nDO YOU?\n\n[Verse 3]\n\nWhat about the homeless man sleeping in the cold?\n\nWhat about the lonely woman getting tired and growing old?\n\nWhat about the little child who doesn't understand\n\nWhy the world keeps turning while nobody takes their hand?\n\nYou don't have to share their faith to recognize their pain,\n\nDon't have to know their history to shelter them from rain.\n\nA little bit of kindness, a little bit of grace,\n\nCould be the very thing that puts a smile upon their face.\n\nWe spend so much time deciding who is wrong and who is right,\n\nWhile somebody's on their knees just trying to survive the night.\n\nGod didn't give us hearts to fill with jealousy and pride,\n\nHe gave us love to carry, not another reason to divide.\n\n[Bridge]\n\nMatthew twenty-two, verse thirty-nine,\n\n\"Thou shalt love thy neighbour as thyself.\"\n\nThat's the Word, that's the message,\n\nNot just something sitting on a shelf.\n\nAnd Matthew seven asks us why\n\nWe see the mote in another's eye,\n\nWhile the beam in our own goes unseen.\n\nMaybe we should look inside.\n\n[Final Chorus]\n\nDO YOU? DO YOU?\n\nLove your neighbor like you're supposed to?\n\nDO YOU? DO YOU?\n\nStand for love when hate comes through?\n\nDO YOU? DO YOU?\n\nPractice all the things you say are true?\n\nYou can talk about salvation,\n\nYou can preach across the nation,\n\nBut love should be part of everything you do!\n\n[Outro]\n\nDo you accept Jesus as your Lord and personal Savior?\n\nThat's a question worth asking.\n\nBut here's another one...\n\nAre you loving the people He told you to love?\n\nDon't judge.\n\nDon't hate.\n\nShow compassion.\n\nShow grace.\n\nDO YOU?\n\n[End]",
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": null,
+      "ascapStatus": "awaiting-registration-review",
+      "isrc": "QTAEZ2687876",
+      "verified": {
+        "credits": true,
+        "ascapWorkId": false,
+        "isrc": true,
+        "lyrics": true,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "earths-heartbeat",
+      "status": "published",
+      "featured": false,
+      "order": 19,
+      "title": "Earth's Heartbeat",
+      "genre": "pop",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/earths-heartbeat.jpg",
+        "alt": "Album artwork for Earth's Heartbeat by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/bcb02c05/trk_mw4dleag2m9z3h.mp3",
+        "format": "mp3",
+        "durationSec": 308,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": null,
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": "940736940",
+      "ascapStatus": "registered",
+      "isrc": null,
+      "verified": {
+        "credits": true,
+        "ascapWorkId": true,
+        "isrc": false,
+        "lyrics": false,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "famous-in-my-mind",
+      "status": "published",
+      "featured": false,
+      "order": 20,
+      "title": "Famous in My Mind",
+      "genre": "pop",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/famous-in-my-mind.jpg",
+        "alt": "Album artwork for Famous in My Mind by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/7824ad6c/trk_mw4dlkdgsxyd4f.mp3",
+        "format": "mp3",
+        "durationSec": 246,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": "[Intro]\n\n쉿! 조용히 해 봐\n지금부터 내 무대야\n하나, 둘, 셋, 넷!\n\nHey! Hey!\nWho's that girl?\nIt's me!\nLet's go!\n\n[Verse 1]\n\n아침부터 거울 앞에 서서\n오늘의 주인공은 바로 나\n헝클어진 머리도 괜찮아\n내 눈엔 완벽한 스타니까\n\n커피 한 잔 들고 런웨이\n거실 바닥 위를 걸어가\n슬리퍼 신고 포즈를 취해\n상상 속의 팬들이 소리쳐\n\n[Verse 2]\n\n팔로워는 아직 많지 않아\n근데 자신감은 하늘을 날아\n휴대폰 카메라 켜고 인사해\n\"안녕하세요, 오늘도 빛날게!\"\n\n엄마가 문 열고 물어봐\n\"혼자서 지금 뭐 하는 거야?\"\n난 웃으며 대답해\n\"잠깐만요, 공연 중이에요!\"\n\n[Pre-Chorus]\n\n불빛이 켜져, 심장이 뛰어\n내 작은 방이 무대가 되어\n누가 뭐래도 난 괜찮아\n지금 이 순간 내가 빛나\n\nOh-oh-oh!\n더 크게 외쳐 봐!\nOh-oh-oh!\n준비됐어, 다 같이!\n\n[Chorus]\n\nFAMOUS IN MY MIND!\nI'm a superstar tonight!\n손을 높이 들어 봐\nEverybody, feel alive!\n\nFAMOUS IN MY MIND!\nShining in my own spotlight!\n세상이 몰라도 좋아\nI'm the queen of my own life!\n\nHey! Hey!\nFamous in my mind!\nHey! Hey!\nI'm a superstar tonight!\n\n[Post-Chorus]\n\n나나나, 나나나!\n오늘 밤은 내가 스타!\n나나나, 나나나!\n모두 함께 소리 질러!\n\nBoom! Boom!\nTurn it up!\nBoom! Boom!\nNever stop!\n\n[Verse 3]\n\n빨래 더미 옆에 트로피\n리모컨은 나의 마이크지\n냉장고 불빛은 스포트라이트\n물 한 잔 마셔도 화보 같지\n\n친구가 전화해, \"어디야?\"\n\"나 지금 월드 투어 중이야!\"\n사실은 소파 위에 앉아\n과자 먹으며 춤추는 중이야\n\n[Verse 4]\n\n돈도 명성도 아직 없지만\n내 꿈의 크기는 우주만 해\n작은 시작도 멋진 거잖아\n오늘도 난 나답게 빛날래\n\n실수해도 다시 시작해\n음이 틀려도 웃어넘겨\n내 인생의 주인공은 나\n자, 이제 볼륨을 더 높여!\n\n[Pre-Chorus]\n\n불빛이 켜져, 심장이 뛰어\n내 작은 방이 무대가 되어\n누가 뭐래도 난 괜찮아\n지금 이 순간 내가 빛나\n\nOh-oh-oh!\n더 크게 외쳐 봐!\nOh-oh-oh!\n준비됐어, 다 같이!\n\n[Chorus]\n\nFAMOUS IN MY MIND!\nI'm a superstar tonight!\n손을 높이 들어 봐\nEverybody, feel alive!\n\nFAMOUS IN MY MIND!\nShining in my own spotlight!\n세상이 몰라도 좋아\nI'm the queen of my own life!\n\nHey! Hey!\nFamous in my mind!\nHey! Hey!\nI'm a superstar tonight!\n\n[Dance Break]\n\n하나! 둘! 셋! 넷!\nEverybody, hit that beat!\n\n왼쪽! 오른쪽!\n흔들어, 더 신나게!\n\nHEY! HEY!\nWho runs the show?\nME! ME!\nNow you know!\n\nHEY! HEY!\nTurn it up!\nHEY! HEY!\nNever stop!\n\n[Bridge]\n\n가끔은 꿈이 너무 커 보여\n아무도 내 이름을 몰라도\n내 마음속 작은 무대 위에\n언제나 빛나는 내가 있어\n\n[Member 3 Joins, Harmonies Building]\n\n언젠가 진짜 무대에 서면\n오늘의 나를 기억할 거야\n그날이 올 때까지 난\n계속 노래하고 춤출 거야\n\n[Build-Up]\n\nAre you ready?\n준비됐어?\n더 높이!\n더 크게!\n\nThree! Two! One!\nLET'S GO!\n\n[Final Chorus]\n\nFAMOUS IN MY MIND!\nI'm a superstar tonight!\n손을 높이 들어 봐\nEverybody, feel alive!\n\nFAMOUS IN MY MIND!\nShining in my own spotlight!\n세상이 몰라도 좋아\nI'm the queen of my own life!\n\nFAMOUS IN MY MIND!\nWatch me shine, watch me fly!\n내 꿈은 멈추지 않아\nI'm a superstar tonight!\n\n[Outro]\n\n공연 끝났습니다!\n감사합니다, 여러분!\n\n[Member 2, Laughing]\n\n근데 관객은 어디 있어?\n\n[All Four]\n\nHAHA!\nFAMOUS IN MY MIND!\n\n[End]",
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": "940736945",
+      "ascapStatus": "registered",
+      "isrc": null,
+      "verified": {
+        "credits": true,
+        "ascapWorkId": true,
+        "isrc": false,
+        "lyrics": true,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "father-of-many-nations",
+      "status": "published",
+      "featured": false,
+      "order": 21,
+      "title": "Father of Many Nations (Genesis Chapters 13 to 17)",
+      "genre": "christian-worship",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/father-of-many-nations.jpg",
+        "alt": "Album artwork for Father of Many Nations (Genesis Chapters 13 to 17) by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/724a8c33/trk_mwzwrxu0t4kdo3.mp3",
+        "format": "mp3",
+        "durationSec": 278,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": "[Spoken Intro - Deep reverent male voice,\ngentle instrumental music underneath]\n\nLook now toward heaven,\nand tell the stars,\nif thou be able to number them:\nand he said unto him,\nSo shall thy seed be.\n\n[Instrumental Transition - Acoustic guitar,\nsoft harp and gentle drums]\n\n[Verse 1]\n\nOut of Egypt Abram came,\nWith riches and cattle to his name.\nReturning to the altar where he prayed,\nRemembering the promise God had made.\n\nBut Abram and Lot had grown so great,\nThe land could not sustain their estates.\nRather than quarrel, rather than fight,\nAbram offered Lot the first choice of sight.\n\nLot chose the valley where waters flowed,\nToward the plains of Jordan he would go.\nAbram remained in Canaan's land,\nStill guided by the Almighty's hand.\n\n[Pre-Chorus]\n\nLook to the north, look to the south,\nThe promise came from the Father's mouth.\nLook to the east, look to the west,\nThe generations to come shall be blessed.\n\n[Chorus]\n\nFather of many nations,\nLook upon the stars tonight.\nEvery promise God has spoken\nShall unfold before your sight.\n\nThough the years have passed before you,\nThough your youth has slipped away,\nHe is still the God Almighty,\nAnd His promise stands today.\n\n[Instrumental Transition - Dramatic cello,\ndeep drums and cinematic strings]\n\n[Verse 2]\n\nKings went to war across the land,\nAnd Lot was taken by an enemy's hand.\nWhen Abram heard of his nephew's plight,\nHe gathered his men and rode through the night.\n\nThree hundred eighteen answered the call,\nWith courage and faith they risked it all.\nThey brought back Lot and those taken away,\nReturning victorious from battle that day.\n\nThe king of Salem brought bread and wine,\nA blessing from the Lord divine.\nMelchizedek, priest of God Most High,\nBlessed Abram beneath the open sky.\n\n[Choir]\n\nBlessed be the Lord Most High,\nMaker of the earth and sky.\nAll the glory, all the praise,\nBelong to Him through endless days.\n\n[Instrumental Transition - Soft piano,\nheavenly harp and peaceful strings]\n\n[Verse 3]\n\nThe word of the Lord came in a vision,\nBringing Abram heavenly reassurance.\nBut Abram wondered who would carry his name,\nFor no child of his own had yet came.\n\nGod brought him beneath the midnight sky,\nWhere countless stars were shining high.\nThe heavens held a promise that night,\nAnd Abram believed, for his faith was right.\n\nA covenant made as darkness fell,\nA future only God could foretell.\nThrough generations, through sorrow and pain,\nHis descendants would return again.\n\n[Chorus]\n\nFather of many nations,\nLook upon the stars tonight.\nEvery promise God has spoken\nShall unfold before your sight.\n\nThough the years have passed before you,\nThough your youth has slipped away,\nHe is still the God Almighty,\nAnd His promise stands today.\n\n[Instrumental]\n\n[Verse 4]\n\nThe years went by, still no child came,\nAnd Sarai carried sorrow and pain.\nShe gave her handmaid Hagar to Abram,\nHoping through her a child would come.\n\nBut bitterness grew between the two,\nAnd Hagar fled with nowhere to turn to.\nBeside a fountain in the wilderness,\nAn angel found her in her distress.\n\nThe Lord had heard her suffering cries,\nHe saw the tears within her eyes.\nA son named Ishmael she would bear,\nA reminder that God had heard her prayer.\n\nAt eighty-six, Abram held his son,\nBut God's unfolding plan was not yet done.\n\n[Instrumental Break - Gentle harp,\nemotional strings and distant choir]\n\n[Verse 5]\n\nNinety-nine years had Abram known,\nWhen God appeared and made His purpose known.\nAbram fell upon his face,\nBefore the presence of heavenly grace.\n\nA covenant through generations,\nA promise reaching many nations.\nKings would rise and kingdoms grow,\nFrom the seed the Lord would bestow.\n\n[Music Softens]\n\n[Spoken Scripture]\n\nI am the Almighty God;\nwalk before me, and be thou perfect.\n\n[Orchestral Build - Rising strings,\ngospel organ and powerful drums]\n\n[Spoken Scripture]\n\nNeither shall thy name any more be called Abram,\nbut thy name shall be Abraham;\nfor a father of many nations have I made thee.\n\n[Choir]\n\nAbraham!\nAbraham!\nFather of many nations!\nChosen by the Almighty God!\n\n[Verse 6]\n\nNo longer Sarai would be her name,\nFor Sarah now she would be proclaimed.\nThe Lord would bless her with a son,\nThough she thought her childbearing years were done.\n\nAbraham fell upon his face,\nAnd laughed at the wonder of such grace.\nCould a man of a hundred hold a son?\nCould Sarah bear a little one?\n\nThe Lord had heard his plea for Ishmael,\nAnd promised blessings for him as well.\nTwelve princes from his seed would rise,\nA mighty nation beneath the skies.\n\nBut through Isaac the covenant would remain,\nA son promised by God and called by name.\n\n[Bridge - Emotional lead vocal,\ngospel choir gradually rising]\n\nThe covenant marked upon that day,\nAbraham obeyed without delay.\nHe and his household received the sign,\nOf a sacred promise for all time.\n\nGod is not limited by the years,\nNor by our doubts, nor by our fears.\nWhen earthly hope has slipped away,\nThe word of God shall never sway.\n\nWhat seems impossible in human eyes,\nIs never beyond the Lord Most High.\nHe sees the things we cannot see,\nAnd holds the promise of what shall be.\n\n[Choir Build - Gospel organ,\npowerful drums and full orchestra]\n\nCount the stars!\nCount the grains of sand!\nRemember the promise!\nRemember the land!\n\nThrough every generation,\nThrough every tribe and nation,\nThe Almighty keeps His word!\nPraise the everlasting Lord!\n\n[Final Chorus - Full gospel choir,\npowerful male lead and triumphant orchestra]\n\nFather of many nations,\nLook upon the stars tonight.\nEvery promise God has spoken\nShall unfold before your sight.\n\nThough the years have passed before you,\nThough your youth has slipped away,\nHe is still the God Almighty,\nAnd His promise stands today.\n\nAbraham, your name shall carry\nThrough the generations yet to come.\nSarah shall rejoice in wonder,\nWhen she holds her promised son.\n\nFather of many nations,\nLet the heavens sing His praise.\nGlory to the God Almighty,\nNow and through eternal days.\n\n[Instrumental - Orchestra slowly fades,\nreturning to heavenly harp and piano]\n\n[Soft Male Vocal]\n\nFrom the dust beneath his footsteps,\nTo the stars above his head,\nAbraham would walk believing\nEvery word the Lord had said.\n\n[Soft Gospel Choir]\n\nThe promise stands.\nThe covenant remains.\nThe Almighty God\nForever reigns.\n\nAmen.\n\n[Instrumental Outro - Peaceful harp,\ndelicate piano and beautiful fading strings]",
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": null,
+      "ascapStatus": "awaiting-registration-review",
+      "isrc": "QTAFD2665071",
+      "verified": {
+        "credits": true,
+        "ascapWorkId": false,
+        "isrc": true,
+        "lyrics": true,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "feed-the-fire",
+      "status": "published",
+      "featured": false,
+      "order": 22,
+      "title": "Feed the Fire",
+      "registeredTitle": "FEED THE FIRE",
+      "genre": "rock",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/feed-the-fire.jpg",
+        "alt": "Album artwork for Feed the Fire by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/3d980ab0/trk_mx8c30ysgzhze1.mp3",
+        "format": "mp3",
+        "durationSec": 278,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": "[Intro]\n\nGo ahead.\nThrow another stone.\nI dare you!\n\n[Verse 1]\n\nEvery door slammed in my face,\nEvery dream they tried to erase,\nEvery promise turned to dust,\nEvery hand I shouldn't trust.\n\nI've been crawling through the wreckage,\nI've been choking on defeat,\nBut the world forgot one thing—\nI always get back on my feet!\n\n[Pre-Chorus]\n\nYou thought the pressure would destroy me,\nYou thought I'd disappear,\nBut everything you threw against me\nMade me stronger than my fear!\n\n[Chorus]\n\nThrow another stone, I'll build my throne,\nI've learned to fight this war alone.\nEvery setback takes me higher,\nYou can't kill what feeds the fire.\nLet the thunder shake the ground,\nI won't bow, I won't back down.\nTake your darkness, take your lies,\nWatch the flames behind my eyes!\n\n[Verse 2]\n\nI'm done begging for acceptance,\nDone with waiting for my turn,\nLet them underestimate me,\nI've got gasoline to burn.\n\nEvery failure, every scar,\nEvery battle I've been through,\nOnly made my spirit stronger,\nNow there's nothing I can't do!\n\n[Pre-Chorus]\n\nYou thought the pressure would destroy me,\nYou thought I'd disappear,\nBut everything you threw against me\nMade me stronger than my fear!\n\n[Chorus]\n\nThrow another stone, I'll build my throne,\nI've learned to fight this war alone.\nEvery setback takes me higher,\nYou can't kill what feeds the fire.\nLet the thunder shake the ground,\nI won't bow, I won't back down.\nTake your darkness, take your lies,\nWatch the flames behind my eyes!\n\n[Breakdown]\n\nBRING THE PRESSURE!\nBRING THE PAIN!\nWATCH ME GET BACK UP AGAIN!\n\nNO MORE DOUBTING!\nNO MORE FEAR!\nI'M STILL STANDING!\nI'M STILL HERE!\n\n[Heavy Guitar Solo]\n\n[Bridge]\n\nI don't need your permission,\nI don't need your hollow crown,\nI am everything I fought for,\nAnd you're never taking me down!\n\nLet the walls come crashing over,\nLet the storm unleash its rage,\nI refuse to live defeated,\nI refuse to die inside a cage!\n\n[Final Chorus]\n\nThrow another stone, I'll build my throne,\nI've learned to fight this war alone.\nEvery setback takes me higher,\nYou can't kill what feeds the fire.\nLet the thunder shake the ground,\nI won't bow, I won't back down.\nTake your darkness, take your lies,\nWatch the flames behind my eyes!\n\n[Outro]\n\nI AM NOT THE ASHES!\nI AM NOT DEFEAT!\nI AM THE FIRE!\nYOU CAN'T EXTINGUISH ME!\n\n[Abrupt Guitar and Drum Finish]",
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": null,
+      "ascapStatus": "awaiting-registration-review",
+      "isrc": "QTAJC2680308",
+      "verified": {
+        "credits": true,
+        "ascapWorkId": false,
+        "isrc": true,
+        "lyrics": true,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "for-god-is-love",
+      "status": "published",
+      "featured": false,
+      "order": 23,
+      "title": "For God Is Love",
+      "registeredTitle": "FOR GOD IS LOVE",
+      "genre": "christian-worship",
+      "alsoGenres": [
+        "rock"
+      ],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/for-god-is-love.jpg",
+        "alt": "Album artwork for For God Is Love by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/c1db98c0/trk_mwrbb4m2dhrvfv.mp3",
+        "format": "mp3",
+        "durationSec": 278,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": "[Intro]\nLift my name up in love!\nFor I am Almighty God,\nThe Alpha, the Omega,\nThe Beginning and the End!\n\n[Verse 1]\nI forgive each of you of your sins,\nPlease know that I am in your hearts,\nAnd holding on to your hands.\nHe that loveth not knoweth not God;\nFor God is love.\nWe love him, because he first loved us!\n\n[Pre-Chorus]\nO give thanks unto the God of heaven:\nFor his mercy endureth for ever!\nLift my name up in love!\n\n[Chorus]\nFor God so loved the world,\nThat he gave his only begotten Son,\nThat whosoever believeth in him should not perish,\nBut have everlasting life!\nI am Almighty God,\nThe Alpha, the Omega,\nThe Beginning and the End!\n\n[Verse 2]\nI am in your hearts,\nAnd holding on to your hands.\nI forgive each of you of your sins,\nWalk in my grace and stand!\nSurely goodness and mercy shall follow me\nAll the days of my life!\n\n[Pre-Chorus]\nO give thanks unto the God of heaven:\nFor his mercy endureth for ever!\nLift my name up in love!\n\n[Chorus]\nFor God so loved the world,\nThat he gave his only begotten Son,\nThat whosoever believeth in him should not perish,\nBut have everlasting life!\nI am Almighty God,\nThe Alpha, the Omega,\nThe Beginning and the End!\n\n[Bridge]\nThe Beginning and the End!\nHolding on to your hands!\nWe love him, because he first loved us!\nFor God is love!\nO give thanks unto the God of heaven:\nFor his mercy endureth for ever!\n\n[Chorus]\nFor God so loved the world,\nThat he gave his only begotten Son,\nThat whosoever believeth in him should not perish,\nBut have everlasting life!\nI am Almighty God,\nThe Alpha, the Omega,\nThe Beginning and the End!\n\n[Outro]\nSurely goodness and mercy shall follow me\nAll the days of my life!\nI am in your hearts,\nAnd holding on to your hands.\nLift my name up in love!",
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": null,
+      "ascapStatus": "awaiting-registration-review",
+      "isrc": "QTAFA2634551",
+      "verified": {
+        "credits": true,
+        "ascapWorkId": false,
+        "isrc": true,
+        "lyrics": true,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "forty-days-and-forty-nights",
+      "status": "published",
+      "featured": false,
+      "order": 24,
+      "title": "Forty Days and Forty Nights (Genesis 6–9)",
+      "registeredTitle": "FORTY DAYS AND FORTY NIGHTS (Genesis 6–9)",
+      "genre": "christian-worship",
+      "alsoGenres": [
+        "country"
+      ],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/forty-days-and-forty-nights.jpg",
+        "alt": "Album artwork for Forty Days and Forty Nights (Genesis 6–9) by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/85203201/trk_mwyjytf3r2zqhg.mp3",
+        "format": "mp3",
+        "durationSec": 247,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": "[Intro]\nThe world had turned away from God…\nViolence filled the earth…\nBut one man still walked with Him.\nAnd God said,\n“Noah… build the ark.”\nAnd Noah believed.\n\n[Verse 1]\nThe people laughed when Noah raised those beams,\nSaid, “Old man, you’re just chasin’ crazy dreams.”\nBut he kept hammerin’ board by board,\nTrustin’ every promise of the Lord.\n\nThe sky was clear, no sign of rain,\nStill he worked through the mock and pain.\nBy faith he built what he could not see,\nStandin’ on God’s word so faithfully.\n\n[Pre-Chorus]\nWhen the Lord gives a word, you hold on tight,\nEven when the world says you ain’t right.\n\n[Chorus]\nForty days and forty nights,\nNoah held on through the darkest skies.\nWhen the waters rose and the mountains disappeared,\nHe trusted in God instead of living in fear.\n\nThen a dove flew home with an olive leaf,\nA little sign of hope, a moment of relief.\nAnd when God painted a rainbow across the sky,\nHe made a promise for all of time.\n\n[Verse 2]\nTwo by two came walking through,\nEvery creature like the Lord said to do.\nThen Noah led his family in,\nAnd God Himself shut the whole world in.\n\nThen the thunder rolled and the heavens broke,\nJudgment fell with every drop of smoke.\nThe deep burst open, the rain came down,\nAnd the ark rose high above the ground.\n\n[Pre-Chorus]\nWhen the storm gets wild and the night gets long,\nFaith keeps singing its victory song.\n\n[Chorus]\nForty days and forty nights,\nNoah held on through the darkest skies.\nWhen the waters rose and the mountains disappeared,\nHe trusted in God instead of living in fear.\n\nThen a dove flew home with an olive leaf,\nA little sign of hope, a moment of relief.\nAnd when God painted a rainbow across the sky,\nHe made a promise for all of time.\n\n[Bridge]\nIf God can keep an ark on raging seas,\nHe can carry you through any storm you see.\nWhen the waves get high and you’re holdin’ on,\nRemember His promise is never gone.\n\nSame God who guided Noah through the rain,\nCan bring you through your deepest pain.\nJust wait on the dove, keep trustin’ the sign,\nGod still remembers in His perfect time.\n\n[Verse 3]\nThe waters fell and the earth dried out,\nNoah stepped down with a heart of praise and shout.\nHe built an altar, bowed his head,\nThanked the Lord for the path He led.\n\nThen across the sky in colors bright,\nGod set His covenant in the light.\nA bow of mercy for all to see,\nA sign of His love and His faithfulness eternally.\n\n[Final Chorus]\nForty days and forty nights,\nNoah held on through the darkest skies.\nWhen the waters rose and the mountains disappeared,\nHe trusted in God instead of living in fear.\n\nThen a dove flew home with an olive leaf,\nA little sign of hope, a moment of relief.\nAnd when God painted a rainbow across the sky,\nHe made a promise for all of time.\n\nYes, He made a promise for all of time…\nOur God is faithful for all of time.\n\n[Outro]\nWhen the storm comes…\nBuild on His word.\nWhen the rain falls…\nHold to His promise.\nAnd when the rainbow appears…\nRemember—\nGod always keeps His covenant.\n\n[Fade Out]",
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": null,
+      "ascapStatus": "awaiting-registration-review",
+      "isrc": "QTAFD2619087",
+      "verified": {
+        "credits": true,
+        "ascapWorkId": false,
+        "isrc": true,
+        "lyrics": true,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "generation-of-1826",
+      "status": "published",
+      "featured": false,
+      "order": 25,
+      "title": "Generation of 1826",
+      "genre": "country",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/generation-of-1826.jpg",
+        "alt": "Album artwork for Generation of 1826 by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/a44a1ef4/trk_mw4dlp48f1fgrj.mp3",
+        "format": "mp3",
+        "durationSec": 270,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": null,
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": "940736774",
+      "ascapStatus": "registered",
+      "isrc": null,
+      "verified": {
+        "credits": true,
+        "ascapWorkId": true,
+        "isrc": false,
+        "lyrics": false,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "gods-view",
+      "status": "published",
+      "featured": false,
+      "order": 26,
+      "title": "God's View",
+      "genre": "rap-hip-hop",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/gods-view.jpg",
+        "alt": "Album artwork for God's View by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/36931a32/trk_mw4dltv9iw1s2n.mp3",
+        "format": "mp3",
+        "durationSec": 308,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": null,
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": "940736928",
+      "ascapStatus": "registered",
+      "isrc": null,
+      "verified": {
+        "credits": true,
+        "ascapWorkId": true,
+        "isrc": false,
+        "lyrics": false,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "hands-up-to-heaven",
+      "status": "published",
+      "featured": false,
+      "order": 27,
+      "title": "Hands Up to Heaven",
+      "genre": "inspirational",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/hands-up-to-heaven.jpg",
+        "alt": "Album artwork for Hands Up to Heaven by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/e393185d/trk_mw5wbubsqxoppp.mp3",
+        "format": "mp3",
+        "durationSec": 247,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": null,
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": "940736949",
+      "ascapStatus": "registered",
+      "isrc": null,
+      "verified": {
+        "credits": true,
+        "ascapWorkId": true,
+        "isrc": false,
+        "lyrics": false,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "healing-way",
+      "status": "published",
+      "featured": false,
+      "order": 28,
+      "title": "Healing Way",
+      "genre": "country",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/healing-way.jpg",
+        "alt": "Album artwork for Healing Way by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/cca996d7/trk_mwgz6hf5xruui8.mp3",
+        "format": "mp3",
+        "durationSec": 247,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": "I was just a little girl, too young to understand,\nWhy the world could hurt so much at someone else's hands.\nI learned to hide the tears, learned to smile through the pain,\nWondering if the sunshine would ever come again.\n\nI carried things a child should never have to know,\nBut somewhere deep inside me, a little light still glowed.\nI didn't know it then, through every darkened day,\nGod was walking with me down the healing way.\n\n[Verse 2]\n\nI got a job when I was young, just trying to find my place,\nWhen a stranger walked in angry, fear was written on his face.\nHe told us all to hit the ground, I thought my time had come,\nBut somehow we all made it home beneath that setting sun.\n\nI whispered, \"God, don't take me now,\" with everything to say,\nHe spared the lives of everyone who stood in fear that day.\nAnother chapter written, another price to pay,\nAnother time I found myself upon the healing way.\n\n[Chorus]\n\nThat's the healing way, through the fire and the rain,\nThrough the nights I cried to heaven, through the heartbreak and the pain.\nWhen I thought my road was ending, when I couldn't see the light,\nSomething kept me holding on, something helped me fight.\n\nI've been bent, but I've not broken,\nI've got scars I carry today.\nEvery breath's another blessing,\nOn this long and winding healing way.\n\n[Verse 3]\n\nThen came the staph infection, and a blood clot in my lungs,\nI thought, \"Dear God, I'm too young, there's so much I've left undone.\"\nI had a child who needed me, a reason I had to stay,\nAnd I prayed for one more sunrise, just another day.\n\nI fought through all the worry, through the fear I couldn't show,\nWith a mother's heart inside me that refused to let me go.\nI held on to tomorrow, even when the skies were gray,\nAnd found another miracle along the healing way.\n\n[Chorus]\n\nThat's the healing way, through the fire and the rain,\nThrough the nights I cried to heaven, through the heartbreak and the pain.\nWhen I thought my road was ending, when I couldn't see the light,\nSomething kept me holding on, something helped me fight.\n\nI've been bent, but I've not broken,\nI've got scars I carry today.\nEvery breath's another blessing,\nOn this long and winding healing way.\n\n[Verse 4]\n\nThen I heard the words nobody ever wants to hear,\n\"You have cancer,\" and my whole world disappeared.\nI cried, \"Why me, God? Why me?\" as the tears began to fall,\nThen I thought about my daughter, and I knew I'd give my all.\n\nThrough the treatments and the hard days, through the battles no one knew,\nI found a strength inside my soul I never thought I'd have to use.\nI wasn't ready to say goodbye, I had too much love to give,\nSo I faced another mountain, determined I would live.\n\n[Bridge]\n\nFrom a little girl with secrets,\nTo a mother fighting time,\nEvery chapter left its footprints,\nEvery mountain was mine to climb.\n\nAnd I don't know why I'm standing,\nWhen so many storms have blown,\nBut I know that through the darkness,\nI was never walking alone.\n\n[Final Chorus]\n\nThat's the healing way, through the fire and the rain,\nThrough the childhood tears and memories, through the sickness and the pain.\nWhen I thought my road was ending, when I couldn't see the light,\nGod gave me another morning, gave me strength enough to fight.\n\nI've been hurt, but I've kept living,\nAnd my scars don't mean defeat.\nThey're the pages of my story,\nThey're the miles beneath my feet.\n\n[Outro]\n\nStruggles come and struggles go,\nYou never know the time or day.\nBut I'm still here, still writing chapters,\nStill walking down the healing way.\n\nAnd I ain't finished walking yet.",
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": null,
+      "ascapStatus": "awaiting-registration-review",
+      "isrc": "QTAEZ2677555",
+      "verified": {
+        "credits": true,
+        "ascapWorkId": false,
+        "isrc": true,
+        "lyrics": true,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "hello-god",
+      "status": "published",
+      "featured": false,
+      "order": 29,
+      "title": "Hello God",
+      "genre": "inspirational",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/hello-god.jpg",
+        "alt": "Album artwork for Hello God by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/35d06048/trk_mw5wc0f7tq4n77.mp3",
+        "format": "mp3",
+        "durationSec": 247,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": null,
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": "940736790",
+      "ascapStatus": "registered",
+      "isrc": null,
+      "verified": {
+        "credits": true,
+        "ascapWorkId": true,
+        "isrc": false,
+        "lyrics": false,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "his-girl",
+      "status": "published",
+      "featured": false,
+      "order": 30,
+      "title": "His Girl",
+      "genre": "christian-worship",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/his-girl.jpg",
+        "alt": "Album artwork for His Girl by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/825dc28e/trk_mw5wc6ogcrbsnk.mp3",
+        "format": "mp3",
+        "durationSec": 246,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": null,
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": "940736977",
+      "ascapStatus": "registered",
+      "isrc": null,
+      "verified": {
+        "credits": true,
+        "ascapWorkId": true,
+        "isrc": false,
+        "lyrics": false,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "im-still-here",
+      "status": "published",
+      "featured": false,
+      "order": 32,
+      "title": "I'm Still Here",
+      "genre": "pop",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/im-still-here.jpg",
+        "alt": "Album artwork for I'm Still Here by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/858355ad/trk_mwgz6nzdgbjq2c.mp3",
+        "format": "mp3",
+        "durationSec": 247,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": "[Intro]\n\nI see you crying,\nAs I watch from up above.\nI wish that I could hold you,\nAnd surround you with my love.\n\n[Verse 1]\n\nI see you lying in your bed,\nWith memories running through your head.\nYou whisper, \"Momma, why'd you go?\"\nThere's so much that you wish you'd known.\n\nI didn't want to leave you all,\nMy life would had changed after the fall.\nBut Heaven welcomed me one day,\nAnd all my pain was washed away.\n\n[Pre-Chorus]\n\nI know you wish for one more day,\nOne more hug, one more thing to say.\nIf I could whisper in your ear,\nI'd tell you, daughter, I'm still here.\n\n[Chorus]\n\nI'm still here, in the love we shared,\nIn every little memory, every answered prayer.\nWhen you're crying in the darkness,\nWishing I could hold you near,\nClose your eyes and remember,\nMy love is always here.\n\nAnd if a white dove passes by,\nOr sunlight breaks across the sky,\nLet it remind you, through every tear,\nMy precious daughter, I'm still here.\n\n[Verse 2]\n\nI see you reaching for the phone,\nThen remembering that I'm gone.\nYou miss my laughter and my smile,\nYou'd give the world for one more while.\n\nBe strong and never stop holding on.\n\nTalk to me like you used to do,\nTell me all that you've been going through.\nYou don't have to hide the tears you cry,\nA mother's love doesn't say goodbye.\n\n[Chorus]\n\nI'm still here, in the love we shared,\nIn every little memory, every answered prayer.\nWhen you're crying in the darkness,\nWishing I could hold you near,\nClose your eyes and remember,\nMy love is always here.\n\nAnd if a white dove passes by,\nOr sunlight breaks across the sky,\nLet it remind you, through every tear,\nMy precious daughter, I'm still here.\n\n[Bridge]\n\nPlease don't think you have to be strong,\nOr feel you've cried for far too long.\nYou can miss me every single day,\nAnd still find joy along the way.\n\nAnd when you smile, don't feel ashamed,\nMy love for you will never change.\n\n[Final Chorus]\n\nI'm still here, though you can't see my face,\nOur love is something time cannot erase.\nSo live your life, and laugh again,\nLet happiness come rolling in.\n\nAnd when you need your momma near,\nRemember all the love we shared.\nUntil the day we meet again,\nMy precious daughters, I'm still here.\n\n[Outro]\n\nI didn't leave my love behind,\nIt's yours to carry all your life.\n\nSo dry your tears when you are ready,\nAnd know how much I care.\n\nForever your momma...\n\nI'm still here.",
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": null,
+      "ascapStatus": "awaiting-registration-review",
+      "isrc": "QTAEZ2680827",
+      "verified": {
+        "credits": true,
+        "ascapWorkId": false,
+        "isrc": true,
+        "lyrics": true,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "is-it-ending",
+      "status": "published",
+      "featured": false,
+      "order": 33,
+      "title": "Is It Ending?",
+      "genre": "christian-worship",
+      "alsoGenres": [
+        "rock"
+      ],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/is-it-ending.jpg",
+        "alt": "Album artwork for Is It Ending? by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/a976b9cf/trk_mwgze0gcuo34sp.mp3",
+        "format": "mp3",
+        "durationSec": 247,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": null,
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": null,
+      "ascapStatus": "awaiting-registration-review",
+      "isrc": "QTAEZ2677306",
+      "verified": {
+        "credits": true,
+        "ascapWorkId": false,
+        "isrc": true,
+        "lyrics": false,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "my-eternity-you",
+      "status": "published",
+      "featured": false,
+      "order": 37,
+      "title": "My Eternity=You",
+      "genre": "rock",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/my-eternity-you.jpg",
+        "alt": "Album artwork for My Eternity=You by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/731e05a1/trk_mw5wccwlbwiuk3.mp3",
+        "format": "mp3",
+        "durationSec": 246,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": null,
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": "940736971",
+      "ascapStatus": "registered",
+      "isrc": null,
+      "verified": {
+        "credits": true,
+        "ascapWorkId": true,
+        "isrc": false,
+        "lyrics": false,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "oklahoma-sun",
+      "status": "published",
+      "featured": false,
+      "order": 38,
+      "title": "Oklahoma Sun",
+      "genre": "country",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/oklahoma-sun.jpg",
+        "alt": "Album artwork for Oklahoma Sun by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/14ab6945/trk_mw5wcj9wjsk2gu.mp3",
+        "format": "mp3",
+        "durationSec": 246,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": null,
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": "940736756",
+      "ascapStatus": "registered",
+      "isrc": null,
+      "verified": {
+        "credits": true,
+        "ascapWorkId": true,
+        "isrc": false,
+        "lyrics": false,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "paper-weight",
+      "status": "published",
+      "featured": false,
+      "order": 39,
+      "title": "Paper Weight",
+      "genre": "rap-hip-hop",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/paper-weight.jpg",
+        "alt": "Album artwork for Paper Weight by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/c3e2d695/trk_mw5wcphfh73oaa.mp3",
+        "format": "mp3",
+        "durationSec": 247,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": null,
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": "940736943",
+      "ascapStatus": "registered",
+      "isrc": null,
+      "verified": {
+        "credits": true,
+        "ascapWorkId": true,
+        "isrc": false,
+        "lyrics": false,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "red-bird",
+      "status": "published",
+      "featured": false,
+      "order": 42,
+      "title": "Red Bird",
+      "genre": "inspirational",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/red-bird.jpg",
+        "alt": "Album artwork for Red Bird by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/9596163b/trk_mw5wcvxu7dps5n.mp3",
+        "format": "mp3",
+        "durationSec": 247,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": null,
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": "940736955",
+      "ascapStatus": "registered",
+      "isrc": null,
+      "verified": {
+        "credits": true,
+        "ascapWorkId": true,
+        "isrc": false,
+        "lyrics": false,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "soul-sister",
+      "status": "published",
+      "featured": false,
+      "order": 44,
+      "title": "Soul Sister",
+      "genre": "rap-hip-hop",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/soul-sister.jpg",
+        "alt": "Album artwork for Soul Sister by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/324f9bd7/trk_mw5wd7oqzcvm3r.mp3",
+        "format": "mp3",
+        "durationSec": 309,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": null,
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": "940736813",
+      "ascapStatus": "registered",
+      "isrc": null,
+      "verified": {
+        "credits": true,
+        "ascapWorkId": true,
+        "isrc": false,
+        "lyrics": false,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "spirit-of-my-grandpas",
+      "status": "published",
+      "featured": false,
+      "order": 45,
+      "title": "Spirit of My Grandpa's",
+      "genre": "country",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/spirit-of-my-grandpas.jpg",
+        "alt": "Album artwork for Spirit of My Grandpa's by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/e01e09c0/trk_mw5wdg16z0im76.mp3",
+        "format": "mp3",
+        "durationSec": 246,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": null,
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": "940736985",
+      "ascapStatus": "registered",
+      "isrc": null,
+      "verified": {
+        "credits": true,
+        "ascapWorkId": true,
+        "isrc": false,
+        "lyrics": false,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    },
+    {
+      "id": "the-souls-love",
+      "status": "published",
+      "featured": false,
+      "order": 49,
+      "title": "The Soul's Love",
+      "genre": "pop",
+      "alsoGenres": [],
+      "recordingArtist": "MOOD 411",
+      "artwork": {
+        "src": "/assets/songwriter/artwork/the-souls-love.jpg",
+        "alt": "Album artwork for The Soul's Love by MOOD 411",
+        "width": 800,
+        "height": 800
+      },
+      "spotifyUrl": null,
+      "spotifyEmbedUrl": null,
+      "appleMusicUrl": null,
+      "youtubeUrl": null,
+      "otherLinks": [],
+      "audio": {
+        "src": "https://media.thegiftedgirlkim.com/mood411/v1/audio/439c0147/trk_mw5wdm6kd57bkh.mp3",
+        "format": "mp3",
+        "durationSec": 247,
+        "approvedBy": "Kimberly (owner) — GGK Records",
+        "approvedAt": "2026-12-05T01:14:15.133Z"
+      },
+      "lyrics": null,
+      "credits": {
+        "songwriters": [
+          "Kimberly Haggy"
+        ],
+        "contributions": [
+          {
+            "name": "Kimberly Haggy",
+            "role": null,
+            "share": null
+          }
+        ]
+      },
+      "ascapWorkId": "940736876",
+      "ascapStatus": "registered",
+      "isrc": null,
+      "verified": {
+        "credits": true,
+        "ascapWorkId": true,
+        "isrc": false,
+        "lyrics": false,
+        "audio": true,
+        "genre": true,
+        "aiDisclosure": false
+      },
+      "aiDisclosure": {
+        "status": "unreviewed",
+        "statement": null
+      }
+    }
+  ]
+}

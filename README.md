@@ -44,6 +44,7 @@ thegiftedgirlkim-website/
 | [docs/UPDATE_LOGOS.md](docs/UPDATE_LOGOS.md) | Refresh app/brand icons |
 | [docs/DEPLOY.md](docs/DEPLOY.md) | Build and publish the site |
 | [docs/UPDATE_BOOKS.md](docs/UPDATE_BOOKS.md) | Add Amazon links for books |
+| [docs/ADD_SONG.md](docs/ADD_SONG.md) | Add or edit songs in the Songwriter Portfolio |
 
 ## Design Notes
 
