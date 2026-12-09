@@ -1,0 +1,63 @@
+{
+  "eyebrow": "Terms of Use",
+  "title": "Word Search 411",
+  "effectiveDate": "December 8, 2026",
+  "lastUpdated": "December 8, 2026",
+  "intro": "By downloading or using Word Search 411, you agree to these Terms of Use and our Privacy Policy. Word Search 411 is published by The Gifted Girl Kim LLC.",
+  "sections": [
+    {
+      "heading": "1. Personal License",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Gifted Girl Kim LLC grants you a limited, non-exclusive, non-transferable, revocable license to use Word Search 411 for personal, non-commercial entertainment on devices you own or control, subject to the applicable Google Play or Apple App Store terms."
+        }
+      ]
+    },
+    {
+      "heading": "2. Intellectual Property & Content",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "All curated word banks, trivia clues, Story Quest chapters, secret messages, procedural Mystery Picture artwork, branding, and application code are owned by or licensed to The Gifted Girl Kim LLC, excluding open-source packages and third-party advertisements. Trivia clues and facts are for entertainment only and not professional advice."
+        }
+      ]
+    },
+    {
+      "heading": "3. Advertising & Pricing",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Word Search 411 is free to play and supported on mobile devices by a single anchored bottom banner advertisement served by Google AdMob. The app does not include subscriptions or in-app purchases."
+        }
+      ]
+    },
+    {
+      "heading": "4. Local Data & Reset",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Game progress, statistics, streaks, and preferences are stored only on your device. Uninstalling the app or selecting Reset Local Game Data in Settings permanently erases your locally saved progress."
+        }
+      ]
+    },
+    {
+      "heading": "5. Disclaimer & Limitation of Liability",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Word Search 411 is provided \"as is\" and \"as available\" without warranties of any kind to the fullest extent permitted by law. To the maximum extent permitted by law, The Gifted Girl Kim LLC is not liable for indirect, incidental, or consequential damages arising from your use of the app."
+        }
+      ]
+    },
+    {
+      "heading": "6. Updates & Contact",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We may update these Terms of Use from time to time. Questions? Contact thegiftedgirlkim@gmail.com."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "effectiveDate": "December 8, 2026",
+  "lastUpdated": "December 8, 2026",
+  "intro": "The Gifted Girl Kim LLC (\"we,\" \"us,\" or \"our\") publishes Word Search 411 (com.giftedgirlkim.wordsearch411). This Privacy Policy explains how Word Search 411 handles data on your device and how Google AdMob handles advertising data in our mobile apps.",
+  "sections": [
+    {
+      "heading": "1. Offline-First Play & No User Accounts",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Word Search 411 does not require or create online accounts, logins, cloud databases, or developer-operated analytics servers. Core gameplay works fully offline."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Optional guest display name and avatar preference",
+            "Active saved game, scores, lifetime statistics, daily challenge calendar, and streak",
+            "Story Quest chapter progress, unlocked achievements, and recent puzzle history",
+            "App preferences (sound effects, haptics, and reduce motion)"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "This local data is stored exclusively on your device using local app storage (AsyncStorage) and is never transmitted to The Gifted Girl Kim LLC. Android cloud backup is disabled (allowBackup=\"false\")."
+        }
+      ]
+    },
+    {
+      "heading": "2. Advertising & Google AdMob (Mobile Builds)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Android and iOS builds of Word Search 411 display at most one anchored bottom banner advertisement served by the Google Mobile Ads SDK (Google AdMob). There are no interstitial, rewarded, video, or app-open ads. Browser builds do not display AdMob banners."
+        },
+        {
+          "type": "p",
+          "text": "Before requesting ads, the app runs Google's User Messaging Platform (UMP) consent check and, on iOS, Apple's App Tracking Transparency (ATT) prompt when applicable. Ad requests are blocked until UMP confirms ads are permitted. When ads are enabled and permitted, Google AdMob may automatically collect and transmit data over encrypted HTTPS connections to deliver, measure, and prevent fraud on ads, including:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "IP address (which may be used to estimate approximate/coarse location)",
+            "Device or other identifiers (such as Android Advertising ID, App Set ID, or iOS vendor/advertising identifiers where permitted)",
+            "App interaction events (such as ad impressions, views, and clicks)",
+            "Diagnostics and performance data related to ad delivery"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Learn how Google uses data from apps that use its advertising services at https://policies.google.com/technologies/partner-sites."
+        }
+      ]
+    },
+    {
+      "heading": "3. Your Privacy & Advertising Choices",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Regional Consent (EEA, UK, Switzerland, and applicable US states): Where required, Google's UMP consent dialog lets you manage advertising and privacy choices before ads are requested. You can revisit your choices at any time in Settings -> Privacy, Legal & About -> Privacy and Advertising Choices.",
+            "Device Controls: You can reset or limit your Advertising ID or tracking permissions at any time in your Android or iOS system Settings.",
+            "Offline Play: If consent is denied, unavailable, or withdrawn, or if your device is offline, the banner collapses to zero height and gameplay continues."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "4. Deleting Your Data",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Because Word Search 411 does not create online accounts, all player data resides locally on your device. You can permanently erase all saved progress, guest profile details, statistics, streaks, and settings at any time inside the app via Settings -> Privacy, Legal & About -> Reset Local Game Data (with confirmation), or by uninstalling the app."
+        }
+      ]
+    },
+    {
+      "heading": "5. Challenge Links",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When you voluntarily share a challenge link, the link encodes only the puzzle parameters (category, difficulty, seed, game mode, and the optional guest name you entered) so a friend can generate the same board locally. No server stores shared challenge links."
+        }
+      ]
+    },
+    {
+      "heading": "6. Data We Do Not Sell & No Runtime AI",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Gifted Girl Kim LLC does not sell personal information and does not send gameplay data to generative AI services."
+        }
+      ]
+    },
+    {
+      "heading": "7. Children's Privacy",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Word Search 411 configures a conservative G maximum ad content rating in the Google Mobile Ads SDK. We do not knowingly collect personal information from children under 13. Parents or guardians with questions may contact us directly."
+        }
+      ]
+    },
+    {
+      "heading": "8. Changes & Contact",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We may update this Privacy Policy as the app evolves. The effective date above reflects the latest revision. Questions? Email thegiftedgirlkim@gmail.com."
+        }
+      ]
+    }
+  ]
+}

@@ -2,9 +2,11 @@ import { mountShell } from './layout.js';
 import { getSupportApp, supportEmail, renderSupportAppIcon } from './support-hub.js';
 import site from '../data/site.json';
 import digitalChapelPrivacy from '../data/digital-chapel-privacy.json';
+import wordSearch411Privacy from '../data/word-search-411-privacy.json';
 
 const CUSTOM_PRIVACY_DOCS = {
   'digital-chapel': digitalChapelPrivacy,
+  'word-search-411': wordSearch411Privacy,
 };
 
 function escapeHtml(value) {

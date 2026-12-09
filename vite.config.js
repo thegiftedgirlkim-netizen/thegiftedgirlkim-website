@@ -51,6 +51,9 @@ const rootPages = [
   'ggk-commercial-publisher-privacy',
   'ggk-commercial-publisher-terms',
   'mappy-navigation-terms',
+  'word-search-411-terms',
+  'word-search-411-ai-disclosure',
+  'word-search-411-licenses',
   '404'
 ];
 

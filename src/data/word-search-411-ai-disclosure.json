@@ -1,0 +1,41 @@
+{
+  "eyebrow": "AI & Content Disclosure",
+  "title": "Word Search 411",
+  "effectiveDate": "December 8, 2026",
+  "lastUpdated": "December 8, 2026",
+  "intro": "This disclosure explains how puzzles, illustrations, and store assets for Word Search 411 are created and confirms that the app contains no runtime generative AI.",
+  "sections": [
+    {
+      "heading": "1. No Runtime Generative AI",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Word Search 411 does not include chatbots, language models, image generators, or any runtime generative AI features. The app never sends user input or gameplay data to an AI model or external AI API."
+        }
+      ]
+    },
+    {
+      "heading": "2. In-App Game Content & Illustrations",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Puzzles: Generated locally on-device using deterministic algorithms and bundled static word banks across 20 categories.",
+            "Trivia Clues, Secret Messages & Story Quest: Bundled, static, curated text libraries reviewed for family-friendly quality before release.",
+            "Mystery Picture Illustrations: 120 original geometric vector compositions defined as structured shape data in code and rendered locally on-device.",
+            "App Icons & Screenshots: App icons are custom static brand assets; store screenshots are real captures of the running application."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "3. Development Tools & Promotional Graphics",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Standard software engineering tools (including AI coding assistants) were used during software development and documentation preparation, with all shipped code and content reviewed and tested by The Gifted Girl Kim LLC. Any AI-generated promotional store listing graphics (if used) are disclosed in accordance with Google Play and Apple App Store rules."
+        }
+      ]
+    }
+  ]
+}

@@ -283,6 +283,25 @@
         "privacy": "/privacy/ai-fitness-411.html",
         "marketing": "/marketing/ai-fitness-411.html"
       }
+    },
+    {
+      "id": "word-search-411",
+      "name": "Word Search 411",
+      "tagline": "Seven handcrafted word search modes, playable offline.",
+      "description": "Enjoy Classic, Trivia, Scramble, Secret Message, Twisted Words, Mystery Picture, and Story Quest puzzles across 20 curated categories with local on-device progress and a single bottom banner ad.",
+      "icon": "/assets/apps/word-search-411.png",
+      "iconSource": "Kimberly_App_Studio/Apps/WordSearch/assets/icon.png",
+      "category": "Word Games",
+      "status": "Coming Soon on Apple & Google Play",
+      "featured": false,
+      "order": 25,
+      "links": {
+        "ios": "",
+        "android": "",
+        "support": "/support/word-search-411.html",
+        "privacy": "/privacy/word-search-411.html",
+        "marketing": "/marketing/word-search-411.html"
+      }
     }
   ]
 }

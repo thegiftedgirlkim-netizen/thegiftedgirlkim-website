@@ -880,6 +880,55 @@
       ],
       "onDeviceProcessingTitle": "On-Device and Online Processing",
       "onDeviceProcessing": "Your fitness logs and settings are stored on your device. Features that require online processing are described above: AI Coach requests may be processed by DeepSeek and/or Groq, optional meal or nutrition-label images may be processed by Groq, and AI Flag reports are stored temporarily in Supabase for safety review."
+    },
+    "word-search-411": {
+      "version": "1.0.4",
+      "lastUpdated": "December 8, 2026",
+      "onDeviceOnly": true,
+      "marketing": {
+        "headline": "Seven handcrafted word search modes, playable offline.",
+        "intro": [
+          "Word Search 411 is a calm, offline-first word search game built by The Gifted Girl Kim LLC. Every board is generated deterministically on your device across 20 curated categories and 4 difficulties.",
+          "Play with no account, no subscriptions, and no in-app purchases — supported on mobile devices by a single anchored bottom banner ad."
+        ],
+        "features": [
+          "Classic: Timeless word search across 20 categories and 4 difficulties.",
+          "Trivia: Solve curated clues to uncover each hidden word.",
+          "Scramble: Unscramble jumbled words as you search the grid.",
+          "Secret Message: Unused letters spell out an inspiring quote, joke, riddle, or fun fact.",
+          "Twisted Words: Words bend at right angles across the board.",
+          "Mystery Picture: Reveal 120 original procedural illustrations tile by tile.",
+          "Story Quest: Complete 32 original stories across 160 chapters.",
+          "Daily Challenges, local streaks, achievements, and offline challenge links."
+        ],
+        "builtFor": "Designed for relaxed, honest everyday play — all game progress stays locally on your device, and you can reset your local data at any time in Settings."
+      },
+      "knownIssues": [],
+      "plannedFeatures": [
+        "Google Play and Apple App Store launch"
+      ],
+      "faqs": [
+        {
+          "question": "Does Word Search 411 work offline?",
+          "answer": "Yes. All puzzles, word banks, trivia clues, Story Quest chapters, and Mystery Pictures are bundled locally and playable offline."
+        },
+        {
+          "question": "Do I need an account?",
+          "answer": "No. Your optional guest name, scores, streaks, saved games, and preferences stay strictly on your device."
+        },
+        {
+          "question": "How do I reset my local game data?",
+          "answer": "Open Settings -> Privacy, Legal & About -> Reset Local Game Data and confirm to erase all saved progress on your device."
+        },
+        {
+          "question": "How are ads and privacy choices handled?",
+          "answer": "Mobile builds show at most one anchored bottom banner ad from Google AdMob after Google UMP consent checks. You can revisit your choices in Settings -> Privacy, Legal & About -> Privacy and Advertising Choices."
+        },
+        {
+          "question": "Where can I read Terms of Use, AI & Content Disclosure, and Third-Party Licenses?",
+          "answer": "All disclosures are available inside Settings -> Privacy, Legal & About, as well as on thegiftedgirlkim.com at /word-search-411-terms.html, /word-search-411-ai-disclosure.html, and /word-search-411-licenses.html."
+        }
+      ]
     }
   }
 }

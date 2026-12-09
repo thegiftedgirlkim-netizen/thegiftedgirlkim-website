@@ -1,0 +1,45 @@
+{
+  "eyebrow": "Third-Party Licenses",
+  "title": "Word Search 411",
+  "effectiveDate": "December 8, 2026",
+  "lastUpdated": "December 8, 2026",
+  "intro": "Word Search 411 is built with the following open-source libraries and third-party SDKs. We gratefully acknowledge their authors and contributors.",
+  "sections": [
+    {
+      "heading": "1. Open-Source Libraries (MIT License)",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "React & React Native — Meta Platforms, Inc. (MIT)",
+            "Expo SDK & Expo Modules (expo, expo-asset, expo-audio, expo-constants, expo-font, expo-haptics, expo-linear-gradient, expo-linking, expo-splash-screen, expo-status-bar, expo-system-ui, expo-tracking-transparency) — 650 Industries, Inc. (MIT)",
+            "@expo/vector-icons (Ionicons) — Ionic / Expo (MIT)",
+            "@react-native-async-storage/async-storage — React Native Community (MIT)",
+            "react-native-safe-area-context — Th3rd Wave (MIT)"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "2. Advertising SDKs",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "react-native-google-mobile-ads — Invertase (Apache License 2.0)",
+            "Google Mobile Ads SDK & Google User Messaging Platform (UMP) SDK — Google LLC (subject to Google APIs / AdMob Developer Terms)"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "3. License Inquiries",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Complete upstream license texts are maintained in the application's dependency manifests. For license questions, email thegiftedgirlkim@gmail.com."
+        }
+      ]
+    }
+  ]
+}
