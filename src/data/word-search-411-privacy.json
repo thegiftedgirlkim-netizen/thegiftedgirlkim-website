@@ -1,7 +1,7 @@
 {
-  "effectiveDate": "December 8, 2026",
-  "lastUpdated": "December 8, 2026",
-  "intro": "The Gifted Girl Kim LLC (\"we,\" \"us,\" or \"our\") publishes Word Search 411 (com.giftedgirlkim.wordsearch411). This Privacy Policy explains how Word Search 411 handles data on your device and how Google AdMob handles advertising data in our mobile apps.",
+  "effectiveDate": "December 11, 2026",
+  "lastUpdated": "December 11, 2026",
+  "intro": "The Gifted Girl Kim LLC (\"we,\" \"us,\" or \"our\") publishes Word Search 411 (com.giftedgirlkim.wordsearch411). This Privacy Policy explains how Word Search 411 handles data on your device, how optional Apple Game Center works on iOS, and how Google AdMob handles advertising data in our mobile apps.",
   "sections": [
     {
       "heading": "1. Offline-First Play & No User Accounts",
@@ -26,7 +26,25 @@
       ]
     },
     {
-      "heading": "2. Advertising & Google AdMob (Mobile Builds)",
+      "heading": "2. Apple Game Center (iOS, Optional)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "On iPhone and iPad you may optionally sign in to Apple Game Center to sync curated achievements, submit leaderboard scores, view the native Game Center dashboard, and send friend challenges through Apple. Game Center is provided by Apple and governed by Apple\u2019s privacy policy and Game Center terms. Connecting is never required to play. If you decline sign-in, lose connectivity, or switch Game Center accounts, local progress on this device is preserved. Word Search 411 never sends Game Center player IDs or Game Center profile data to Google AdMob or other advertising partners."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Optional \u2014 all seven game modes work fully offline without Game Center",
+            "Apple hosts Game Center accounts, friend lists, challenges, leaderboards, and achievement state",
+            "Disconnect anytime in iOS Settings \u2192 Game Center",
+            "Local device progress remains if you disconnect or change Game Center accounts"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "3. Advertising & Google AdMob (Mobile Builds)",
       "blocks": [
         {
           "type": "p",
@@ -52,29 +70,30 @@
       ]
     },
     {
-      "heading": "3. Your Privacy & Advertising Choices",
+      "heading": "4. Your Privacy & Advertising Choices",
       "blocks": [
         {
           "type": "ul",
           "items": [
             "Regional Consent (EEA, UK, Switzerland, and applicable US states): Where required, Google's UMP consent dialog lets you manage advertising and privacy choices before ads are requested. You can revisit your choices at any time in Settings -> Privacy, Legal & About -> Privacy and Advertising Choices.",
             "Device Controls: You can reset or limit your Advertising ID or tracking permissions at any time in your Android or iOS system Settings.",
-            "Offline Play: If consent is denied, unavailable, or withdrawn, or if your device is offline, the banner collapses to zero height and gameplay continues."
+            "Offline Play: If consent is denied, unavailable, or withdrawn, or if your device is offline, the banner collapses to zero height and gameplay continues.",
+            "Game Center: Disconnect from Game Center in iOS Settings at any time. Local Word Search 411 progress on this device is preserved."
           ]
         }
       ]
     },
     {
-      "heading": "4. Deleting Your Data",
+      "heading": "5. Deleting Your Data",
       "blocks": [
         {
           "type": "p",
-          "text": "Because Word Search 411 does not create online accounts, all player data resides locally on your device. You can permanently erase all saved progress, guest profile details, statistics, streaks, and settings at any time inside the app via Settings -> Privacy, Legal & About -> Reset Local Game Data (with confirmation), or by uninstalling the app."
+          "text": "Because Word Search 411 does not create online accounts, all player data resides locally on your device. You can permanently erase all saved progress, guest profile details, statistics, streaks, and settings at any time inside the app via Settings -> Privacy, Legal & About -> Reset Local Game Data (with confirmation), or by uninstalling the app. Disconnecting from Game Center does not erase local device data; use Reset Local Game Data or uninstall to remove local progress. Game Center cloud progress remains under Apple\u2019s control per Apple\u2019s policies."
         }
       ]
     },
     {
-      "heading": "5. Challenge Links",
+      "heading": "6. Challenge Links",
       "blocks": [
         {
           "type": "p",
@@ -83,7 +102,7 @@
       ]
     },
     {
-      "heading": "6. Data We Do Not Sell & No Runtime AI",
+      "heading": "7. Data We Do Not Sell & No Runtime AI",
       "blocks": [
         {
           "type": "p",
@@ -92,7 +111,7 @@
       ]
     },
     {
-      "heading": "7. Children's Privacy",
+      "heading": "8. Children's Privacy",
       "blocks": [
         {
           "type": "p",
@@ -101,7 +120,7 @@
       ]
     },
     {
-      "heading": "8. Changes & Contact",
+      "heading": "9. Changes & Contact",
       "blocks": [
         {
           "type": "p",
