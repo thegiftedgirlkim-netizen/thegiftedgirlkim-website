@@ -193,12 +193,12 @@
       ]
     },
     "mappy-navigation": {
-      "version": "4.2 (Android Mapbox production)",
-      "lastUpdated": "October 4, 2026",
-      "effectiveDate": "October 4, 2026",
-      "dataCollected": "Mappy Navigation uses precise or approximate location, destinations, route details, and search requests to provide maps, routing, navigation, nearby-place discovery, parking help, train/airport tools, See Before / Street View handoff, arrival help, and watch directions. Saved trips, Arrival Guides, Journey Spots, road reports, recent destinations, Translate history, Parked Here details, offline trip-pack metadata, preferences, and free Guide AI Trip Designer usage counters are stored locally on your device. When you choose optional Guide AI Trip Designer, the trip-planning information you submit is sent through Mappy's backend server to Groq to generate a suggested itinerary. Optional photos are accessed only when you choose to add one. We do not sell personal information or use it for third-party advertising.",
+      "version": "4.3 (Android Mapbox production)",
+      "lastUpdated": "December 23, 2026",
+      "effectiveDate": "December 23, 2026",
+      "dataCollected": "Mappy uses precise or approximate location, destinations, route details, and search requests to provide maps, routing, navigation, nearby-place discovery, parking help, train/airport tools, See Before / Street View handoff, and related journey features. Saved trips, Arrival Guides, Journey Spots, road reports, recent destinations, Translate history, Parked Here details, offline trip-pack metadata, preferences, and free Guide AI Trip Designer usage counters are stored locally on your device. When you choose optional Guide AI Trip Designer, the trip-planning information you submit is sent through Mappy's backend server to Groq to generate a suggested itinerary. Optional photos are accessed only when you choose to add one. Mappy does not sell personal information. Google AdMob may process advertising identifiers and related technical data only for the portrait Trips and Cool Stuff banners described below.",
       "onDeviceOnly": false,
-      "thirdPartyServices": "Mapbox for maps, search, and routing in the current Android production build; Open-Meteo for weather where shown; MyMemory for optional Mappy Plus Translate text you submit; Groq, accessed through Mappy's backend server, for optional AI Trip Designer plans; Google Street View when you choose external 360 View; Apple App Store and Google Play for purchases and subscription management; and native Apple Watch / Wear OS services for companion directions. Store providers process payments, and Mappy does not receive your complete card number.",
+      "thirdPartyServices": "Mapbox for maps, search, and routing in the current Android production build; Open-Meteo for weather where shown; MyMemory for optional Mappy Plus Translate text you submit; Groq, accessed through Mappy's backend server, for optional AI Trip Designer plans; Google Street View when you choose external 360 View; Google AdMob for the portrait Recent Trips and Cool Stuff banners, including advertising consent where required; Apple App Store and Google Play for purchases and subscription management; and native Apple Watch / Wear OS services for companion directions. Store providers process payments, and Mappy does not receive your complete card number.",
       "marketing": {
         "headline": "More than directions — a companion for the whole journey.",
         "intro": [
@@ -243,6 +243,10 @@
         {
           "title": "Maps and Other Providers",
           "body": "Maps, place searches, reverse geocoding, and driving routes are processed by Mapbox. Live train and flight schedules may open an external provider subject to that provider's privacy policy. Weather uses Open-Meteo where shown. Street-level 360 View may open Google Street View externally when you choose that action. Guide place verification and road-mileage checks for AI Trip Designer also use public map services as described above."
+        },
+        {
+          "title": "Advertising",
+          "body": "Mappy shows one Google AdMob adaptive banner at a time on the portrait Recent Trips screen and on the portrait Cool Stuff screen, in the space above Earth View. Ads stay off during active navigation, on the live map, Explore, Earth View, Help, and in landscape. Google's advertising SDK may collect and share the device advertising ID, app set ID, IP address (which can estimate approximate location), app interactions related to ad delivery, and diagnostic information for advertising, analytics, and fraud prevention. Mappy requests advertising consent where required and keeps an Ad Privacy Choices control in Privacy & Data so you can review or change those choices. You can also reset or delete the advertising ID in Android settings. Mappy does not show full-screen or interstitial ads. Development and QA builds use Google sample test advertisements. The Google Play release uses Mappy's AdMob banner units."
         },
         {
           "title": "Photos and Camera",
