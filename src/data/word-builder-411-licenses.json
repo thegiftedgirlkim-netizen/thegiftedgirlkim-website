@@ -1,0 +1,57 @@
+{
+  "eyebrow": "Third-Party Licenses",
+  "title": "Word Builder 411",
+  "effectiveDate": "December 24, 2026",
+  "lastUpdated": "December 24, 2026",
+  "intro": "Word Builder 411 uses the following open-source libraries, dictionary data, and advertising SDKs.",
+  "sections": [
+    {
+      "heading": "1. Application Libraries",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "React and React Native — Meta Platforms, Inc. (MIT)",
+            "Expo, expo-image-picker, and expo-status-bar — 650 Industries, Inc. (MIT)",
+            "@react-native-async-storage/async-storage — React Native Community (MIT)",
+            "react-native-web — Nicolas Gallagher and contributors (MIT)"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "2. Dictionary Data",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Word validation uses the public-domain ENABLE word list. Credit: Alan Beale and M. Cooper."
+        },
+        {
+          "type": "p",
+          "text": "Easy and medium computer players prefer everyday words drawn from SCOWL size 35 and size 50. The collective work is Copyright 2000-2016 by Kevin Atkinson. Permission to use, copy, modify, distribute and sell these word lists is granted without fee, provided that the copyright notice appears in supporting documentation. The lists are provided as is."
+        }
+      ]
+    },
+    {
+      "heading": "3. Advertising",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "react-native-google-mobile-ads — Invertase (Apache License 2.0)",
+            "Google Mobile Ads SDK and Google User Messaging Platform — Google LLC, subject to Google developer terms"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "4. Contact",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "License questions: thegiftedgirlkim@gmail.com."
+        }
+      ]
+    }
+  ]
+}

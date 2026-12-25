@@ -1,0 +1,132 @@
+{
+  "effectiveDate": "December 24, 2026",
+  "lastUpdated": "December 24, 2026",
+  "intro": "The Gifted Girl Kim LLC (\"we,\" \"us,\" or \"our\") publishes Word Builder 411 (com.giftedgirlkim.wordbuilder411). This Privacy Policy explains what the Android app stores on your device, what it sends when you use friend play, and how Google AdMob handles advertising data.",
+  "sections": [
+    {
+      "heading": "1. On-Device Profile and Game Data",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Word Builder 411 creates a local player profile on your device. The app does not ask for an email address, password, or phone number."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Display name, avatar choice, and an optional profile photo you pick from your photo library",
+            "Saved matches, local statistics, Comfort settings, theme and background choices, and advertising consent state",
+            "A player id generated on the device"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "This information is stored in local app storage. A profile photo stays on the device and is not uploaded by Word Builder 411. Android backup is currently enabled, so the device backup service may include local app data under your Google account settings."
+        }
+      ]
+    },
+    {
+      "heading": "2. Friend Play and the Match Server",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Offline Classic Battle, Daily Challenge, and Pass and Play stay on the device. Friend play sends data only after you accept the Terms of Use. The current Android build talks to the match server address shown in Settings. The default address is a local development server, not a public internet game service."
+        },
+        {
+          "type": "p",
+          "text": "When friend play connects, the app may send:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Player id, display name, and avatar id",
+            "Friend code, friend requests, invite tokens, blocks, and reports",
+            "Match seats, moves, scores, and the short reactions Nice word, Wow, and Good game"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Display names are chosen by players and are not checked by a moderation service. Do not put private personal information in a display name."
+        }
+      ]
+    },
+    {
+      "heading": "3. Advertising and Google AdMob",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Android app can show one anchored banner on the home, friends, stats, and results screens. Ads do not appear on the gameplay board. Google's User Messaging Platform asks for advertising consent before ads are requested. You can reopen those choices in Settings."
+        },
+        {
+          "type": "p",
+          "text": "When ads are permitted, Google AdMob may collect and use data to deliver, measure, and protect ads, including:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "IP address, which may be used to estimate approximate location",
+            "Device or advertising identifiers, including the Android advertising ID",
+            "Ad impressions, clicks, and related diagnostic data"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Learn how Google uses data from apps that use its services at https://policies.google.com/technologies/partner-sites."
+        }
+      ]
+    },
+    {
+      "heading": "4. Your Choices",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Use Settings to review advertising privacy choices, open this policy, and open the Terms of Use.",
+            "Reset or limit the advertising ID in Android Settings.",
+            "Continue without personalized ads from Settings. Gameplay remains available.",
+            "Change the match server address in Settings. Friend play cannot connect while that server is offline."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "5. Deleting Your Account and Data",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open Settings and choose Delete account, then confirm. The app deletes the local profile, saved games, statistics, and preferences on this device. If the match server is reachable, the app also asks that server to delete the player record, friend code, friend requests, invites, blocks, and reports, and to replace the display name on stored matches with Deleted player."
+        },
+        {
+          "type": "p",
+          "text": "You can also request deletion without the app at https://thegiftedgirlkim.com/word-builder-411-delete-account.html or by emailing thegiftedgirlkim@gmail.com with the subject Word Builder 411 account deletion and your friend code if you have one. Uninstalling the app removes local data from the device. Google AdMob data is handled under Google's policies."
+        }
+      ]
+    },
+    {
+      "heading": "6. Data We Do Not Sell",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Gifted Girl Kim LLC does not sell personal information. Word Builder 411 does not send gameplay to a generative AI service."
+        }
+      ]
+    },
+    {
+      "heading": "7. Children's Privacy",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Word Builder 411 is a word game. We do not knowingly collect personal information from children under 13. Parents or guardians with questions may contact us."
+        }
+      ]
+    },
+    {
+      "heading": "8. Changes and Contact",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We may update this Privacy Policy as the app changes. The date above is the latest revision. Questions: thegiftedgirlkim@gmail.com."
+        }
+      ]
+    }
+  ]
+}

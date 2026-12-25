@@ -1,0 +1,81 @@
+{
+  "eyebrow": "Terms of Use",
+  "title": "Word Builder 411",
+  "effectiveDate": "December 24, 2026",
+  "lastUpdated": "December 24, 2026",
+  "intro": "By downloading or using Word Builder 411, you agree to these Terms of Use and the Word Builder 411 Privacy Policy. Word Builder 411 is published by The Gifted Girl Kim LLC.",
+  "sections": [
+    {
+      "heading": "1. License",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Gifted Girl Kim LLC grants you a limited, non-exclusive, non-transferable, revocable license to use Word Builder 411 for personal entertainment on devices you own or control, subject to Google Play terms."
+        }
+      ]
+    },
+    {
+      "heading": "2. Play and Conduct",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Word Builder 411 is an original word-building game. You are responsible for the display name you choose and for words and reactions you send during friend play. Do not harass other players, impersonate others, or use the app for unlawful activity. You can block or report a player from the match results screen."
+        }
+      ]
+    },
+    {
+      "heading": "3. Friend Play",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Friend codes, invites, and online turns require you to accept these Terms of Use in the app. The current build uses the match server address in Settings. Offline modes do not require that acceptance."
+        }
+      ]
+    },
+    {
+      "heading": "4. Advertising",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Android app may show a banner advertisement from Google AdMob on home, friends, stats, and results screens. Ads are not shown on the gameplay board. Advertising choices are available in Settings."
+        }
+      ]
+    },
+    {
+      "heading": "5. Your Data",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Local progress stays on your device unless you use friend play. You can delete the account and associated data from Settings, or request deletion at https://thegiftedgirlkim.com/word-builder-411-delete-account.html."
+        }
+      ]
+    },
+    {
+      "heading": "6. Intellectual Property",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Word Builder 411 branding, artwork, and application code are owned by or licensed to The Gifted Girl Kim LLC, excluding open-source packages, dictionary data identified in the licenses page, and third-party advertisements."
+        }
+      ]
+    },
+    {
+      "heading": "7. Disclaimer",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The app is provided as is. We do not guarantee uninterrupted friend-play service, especially while the match server is a local development server."
+        }
+      ]
+    },
+    {
+      "heading": "8. Contact",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Questions about these terms: thegiftedgirlkim@gmail.com."
+        }
+      ]
+    }
+  ]
+}

@@ -933,6 +933,53 @@
           "answer": "All disclosures are available inside Settings -> Privacy, Legal & About, as well as on thegiftedgirlkim.com at /word-search-411-terms.html, /word-search-411-ai-disclosure.html, and /word-search-411-licenses.html."
         }
       ]
+    },
+    "word-builder-411": {
+      "version": "1.0.0",
+      "lastUpdated": "December 24, 2026",
+      "effectiveDate": "December 24, 2026",
+      "onDeviceOnly": false,
+      "dataCollected": "Word Builder 411 stores a local display name, avatar, optional profile photo, saved matches, statistics, and settings on the device. Friend play sends the player id, display name, friend code, and match activity to the match server address in Settings after you accept the Terms of Use. Google AdMob may collect advertising data when ads are permitted.",
+      "onDeviceProcessing": "Offline matches, Comfort settings, themes, and the optional profile photo stay on the device. Friend play uses the match server address shown in Settings.",
+      "thirdPartyServices": "Google AdMob and Google User Messaging Platform for the optional banner ad and advertising consent. No other advertising SDK is included.",
+      "marketing": {
+        "headline": "Build words, challenge friends, and play at your own pace.",
+        "intro": [
+          "Word Builder 411 is an original word-building game from The Gifted Girl Kim LLC.",
+          "Play offline against the computer or on one device, or use a friend code when the match server is available."
+        ],
+        "features": [
+          "Classic Battle, Daily Challenge, and Pass and Play.",
+          "Friend codes, invite tokens, block, and report.",
+          "Comfort settings, themes, photo backgrounds, and large-tile options.",
+          "A banner ad may appear on home, friends, stats, and results, never on the gameplay board."
+        ],
+        "builtFor": "Made for readable, comfortable word play. You can delete the local account and associated data from Settings."
+      },
+      "knownIssues": [
+        "Friend play currently uses the match server address in Settings. The default address is a local development server."
+      ],
+      "plannedFeatures": [
+        "Google Play release after owner approval"
+      ],
+      "faqs": [
+        {
+          "question": "Do I need an account?",
+          "answer": "The app creates a local player profile. It does not ask for an email address or password. Friend play uses a friend code after you accept the Terms of Use."
+        },
+        {
+          "question": "How do I delete my account?",
+          "answer": "Open Settings, tap Delete account, then confirm. You can also use https://thegiftedgirlkim.com/word-builder-411-delete-account.html."
+        },
+        {
+          "question": "Where are ads shown?",
+          "answer": "A banner may appear on home, friends, stats, and results after advertising consent. Ads are not shown on the gameplay board."
+        },
+        {
+          "question": "Where are the Terms of Use and licenses?",
+          "answer": "Settings links to the Privacy Policy, Terms of Use, support, and licenses. The public pages are /privacy/word-builder-411.html, /word-builder-411-terms.html, and /word-builder-411-licenses.html."
+        }
+      ]
     }
   }
 }

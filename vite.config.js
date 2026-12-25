@@ -54,6 +54,9 @@ const rootPages = [
   'word-search-411-terms',
   'word-search-411-ai-disclosure',
   'word-search-411-licenses',
+  'word-builder-411-terms',
+  'word-builder-411-licenses',
+  'word-builder-411-delete-account',
   '404'
 ];
 
