@@ -409,12 +409,12 @@
       ]
     },
     "dream-board": {
-      "version": "1.0",
-      "lastUpdated": "July 2026",
-      "effectiveDate": "July 2, 2026",
-      "dataCollected": "Dreamy Board stores vision boards, journal entries, doodles, goals, vault items, and app preferences locally on your device. We do not upload your creative content to our servers or sell personal information.",
+      "version": "1.1.2",
+      "lastUpdated": "December 2026",
+      "effectiveDate": "December 26, 2026",
+      "dataCollected": "Dreamy Board stores journals, vision boards, goals, doodles, vault items, and the last Dreamy prompt you chose locally on your device. We do not upload this content to our servers or sell personal information.",
       "onDeviceOnly": true,
-      "thirdPartyServices": "No third-party advertising or analytics SDKs. Apple App Store and Google Play process purchases under their own privacy policies when applicable. Photo library access is used only when you choose to add images.",
+      "thirdPartyServices": "No third-party advertising, analytics, or tracking SDKs. Dreamy Board 1.1.2 has no ads and does not require an account. The system photo picker is used only when you choose to add an image. Support, privacy, and review links open only if you tap them.",
       "marketing": {
         "headline": "Dream boldly. Plan gently. Create with Dreamy.",
         "intro": [
@@ -427,6 +427,8 @@
           "Doodle Dreams drawing pad with saved drawings",
           "Dream Tracker for goals and milestones",
           "Dream Vault for photos, notes, and favorites",
+          "Dream of the Day that follows your local calendar date",
+          "Dreamy guided prompts — short scripted activities, not a chat",
           "Export and import JSON backups from Settings",
           "Private on-device storage — no account required"
         ],
@@ -434,8 +436,20 @@
       },
       "extraSections": [
         {
-          "title": "Photos and Photo Library",
-          "body": "Dreamy Board may request access to your photo library only when you choose to add images to vision boards or the Dream Vault. Images you add stay on your device as part of your personal content. We do not sell your photos."
+          "title": "What We Store",
+          "body": "Dreamy Board stores only the content you create in the app, plus the last guided prompt you chose. Dreamy uses short scripted prompts. Dreamy is not a chatbot and does not use generative AI."
+        },
+        {
+          "title": "Photos",
+          "body": "If you add a photo to a vision board or the Dream Vault, the system photo picker lets you choose that image. The photo stays on your device with your other Dreamy Board content. We do not sell your photos."
+        },
+        {
+          "title": "Device Backup",
+          "body": "If Android backup is turned on for this device, the operating system may include local app data in that backup. You can export a JSON backup yourself from Settings at any time."
+        },
+        {
+          "title": "Network",
+          "body": "The app can open support, privacy, and review pages if you tap those links. Your creative content is not sent with those visits."
         },
         {
           "title": "Backups and Data Deletion",
@@ -444,8 +458,6 @@
       ],
       "knownIssues": [],
       "plannedFeatures": [
-        "Cloud backup option in a future update",
-        "Print and share vision board layouts",
         "More Dreamy encouragement prompts"
       ],
       "faqs": [
@@ -459,11 +471,15 @@
         },
         {
           "question": "How do I contact support?",
-          "answer": "Email thegiftedgirlkim@gmail.com with your app version and device type (iPhone or Android). We're happy to help."
+          "answer": "Email thegiftedgirlkim@gmail.com with your app version (1.1.2) and device type (iPhone or Android). We're happy to help."
         },
         {
           "question": "How do I leave a review?",
-          "answer": "Once Dreamy Board is live on the App Store or Google Play, open Settings → Leave a Review in the app, or find Dreamy Board on the store and tap Rate & Review. Thank you for supporting indie apps!"
+          "answer": "Open Settings → Leave a Review in Dreamy Board, or find Dreamy Board on the App Store or Google Play and tap Rate & Review. Thank you for supporting indie apps!"
+        },
+        {
+          "question": "Is Dreamy a chatbot?",
+          "answer": "No. Dreamy offers short scripted prompts and guided activities. Dreamy is not a chatbot and does not use generative AI."
         }
       ]
     },

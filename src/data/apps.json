@@ -119,18 +119,19 @@
     },
     {
       "id": "dream-board",
-      "name": "Dream Board",
+      "name": "Dreamy Board",
       "tagline": "Dream boldly with Dreamy the Cloud.",
       "description": "A personal vision board, dream journal, doodle pad, and goal tracker \u2014 designed to help you dream boldly and follow through, all on your device.",
       "icon": "/assets/apps/dream-board.png",
       "iconSource": "Kimberly_App_Studio/Archives/Moved Folder Archives/Dream_Board_FULL_ARCHIVE_20260624_201612.zip \u2192 Dream Board/App Icon.png",
       "category": "Creativity",
-      "status": "Preparing for App Store",
+      "status": "Live on Apple & Google Play",
       "featured": false,
       "order": 23,
+      "iosAppId": "6786846878",
       "links": {
-        "ios": "",
-        "android": "",
+        "ios": "https://apps.apple.com/app/id6786846878",
+        "android": "https://play.google.com/store/apps/details?id=com.dreamboard.app",
         "support": "/support/dream-board.html",
         "privacy": "/privacy/dream-board.html",
         "marketing": "/marketing/dream-board.html"
