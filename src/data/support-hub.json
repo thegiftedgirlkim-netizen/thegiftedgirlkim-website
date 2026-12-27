@@ -412,9 +412,10 @@
       "version": "1.1.2",
       "lastUpdated": "December 2026",
       "effectiveDate": "December 26, 2026",
-      "dataCollected": "Dreamy Board stores journals, vision boards, goals, doodles, vault items, and the last Dreamy prompt you chose locally on your device. We do not upload this content to our servers or sell personal information.",
-      "onDeviceOnly": true,
-      "thirdPartyServices": "No third-party advertising, analytics, or tracking SDKs. Dreamy Board 1.1.2 has no ads and does not require an account. The system photo picker is used only when you choose to add an image. Support, privacy, and review links open only if you tap them.",
+      "dataCollected": "Dreamy Board stores journals, vision boards, goals, doodles, vault items, and the last Dreamy prompt you chose locally on your device. We do not upload this creative content to our servers or sell personal information. The Android app shows a Google AdMob banner on Home and the Vision Board overview. Google may collect an IP address, advertising ID, ad interactions, and diagnostic information to show and measure ads, prevent fraud, and, where allowed, personalize ads. The iOS app does not show ads.",
+      "onDeviceOnly": false,
+      "onDeviceProcessing": "Yes — journals, vision boards, goals, doodles, vault items, and Dreamy prompt choices stay on your device. Android banner ads use Google AdMob and do not upload that creative content.",
+      "thirdPartyServices": "Android uses Google AdMob and the Google User Messaging Platform for banner ads and advertising consent. Ads appear only on Home and the Vision Board overview. Journals, doodle canvases, Dream Vault, and Dreamy guided activities do not show ads. iOS has no ads. The system photo picker is used only when you choose to add an image. Support, privacy, review, and consent pages open only if you tap them.",
       "marketing": {
         "headline": "Dream boldly. Plan gently. Create with Dreamy.",
         "intro": [
@@ -448,8 +449,12 @@
           "body": "If Android backup is turned on for this device, the operating system may include local app data in that backup. You can export a JSON backup yourself from Settings at any time."
         },
         {
+          "title": "Advertising on Android",
+          "body": "The Android version of Dreamy Board shows a Google AdMob adaptive banner on Home and the Vision Board overview. Ads do not appear inside journals, doodle canvases, Dream Vault, or Dreamy guided activities, and they do not cover navigation. You can reset or delete the advertising ID in Android settings. Where required, Ad privacy options in Settings let you manage consent. The iOS version has no ads."
+        },
+        {
           "title": "Network",
-          "body": "The app can open support, privacy, and review pages if you tap those links. Your creative content is not sent with those visits."
+          "body": "The Android app uses the network to load banner ads. The app can also open support, privacy, review, and consent pages if you tap those links. Your creative content is not sent with those visits."
         },
         {
           "title": "Backups and Data Deletion",
