@@ -1,6 +1,7 @@
 import { mountShell } from './layout.js';
 import { getSupportApps, renderSupportAppIcon } from './support-hub.js';
 import hubData from '../data/support-hub.json';
+import { corporateContactHtml } from './contact-links.js';
 
 function mountPrivacyHome() {
   const mount = document.querySelector('[data-privacy-home]');
@@ -85,6 +86,7 @@ function mountPrivacyHome() {
 
           <h2>Contact</h2>
           <p>Questions about privacy? Email <a href="mailto:thegiftedgirlkim@gmail.com">thegiftedgirlkim@gmail.com</a>.</p>
+          ${corporateContactHtml()}
           <p><em>Last updated: June 26, 2026</em></p>
         </div>
 

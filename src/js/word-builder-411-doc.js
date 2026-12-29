@@ -1,29 +1,20 @@
 import { mountShell } from './layout.js';
 import termsDoc from '../data/word-builder-411-terms.json';
 import licensesDoc from '../data/word-builder-411-licenses.json';
+import { corporateContactHtml, escapeHtml, linkifyEmails } from './contact-links.js';
 
 const DOCS = {
   terms: termsDoc,
   licenses: licensesDoc,
 };
 
-function escapeHtml(value) {
-  return String(value ?? '').replace(/[&<>"']/g, (char) => ({
-    '&': '&amp;',
-    '<': '&lt;',
-    '>': '&gt;',
-    '"': '&quot;',
-    "'": '&#039;',
-  })[char]);
-}
-
 function renderBlocks(blocks = []) {
   return blocks.map((block) => {
     if (block.type === 'ul') {
-      const items = (block.items || []).map((item) => `<li>${escapeHtml(item)}</li>`).join('');
+      const items = (block.items || []).map((item) => `<li>${linkifyEmails(item)}</li>`).join('');
       return `<ul>${items}</ul>`;
     }
-    return `<p>${escapeHtml(block.text)}</p>`;
+    return `<p>${linkifyEmails(block.text)}</p>`;
   }).join('\n');
 }
 
@@ -50,6 +41,7 @@ function mountDoc() {
       <div class="container prose">
         <p>${escapeHtml(doc.intro)}</p>
         ${sections}
+        ${corporateContactHtml()}
         <div class="hero__actions">
           <a href="/privacy/word-builder-411.html" class="btn btn-primary">Privacy Policy</a>
           <a href="/support/word-builder-411.html" class="btn btn-secondary">Support</a>

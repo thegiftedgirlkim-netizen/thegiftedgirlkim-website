@@ -4,6 +4,7 @@ import site from '../data/site.json';
 import digitalChapelPrivacy from '../data/digital-chapel-privacy.json';
 import wordSearch411Privacy from '../data/word-search-411-privacy.json';
 import wordBuilder411Privacy from '../data/word-builder-411-privacy.json';
+import { corporateContactHtml, linkifyEmails } from './contact-links.js';
 
 const CUSTOM_PRIVACY_DOCS = {
   'digital-chapel': digitalChapelPrivacy,
@@ -27,10 +28,10 @@ function renderBlocks(blocks = []) {
       return `<h3>${escapeHtml(block.text)}</h3>`;
     }
     if (block.type === 'ul') {
-      const items = (block.items || []).map((item) => `<li>${escapeHtml(item)}</li>`).join('');
+      const items = (block.items || []).map((item) => `<li>${linkifyEmails(item)}</li>`).join('');
       return `<ul>${items}</ul>`;
     }
-    return `<p>${escapeHtml(block.text)}</p>`;
+    return `<p>${linkifyEmails(block.text)}</p>`;
   }).join('\n');
 }
 
@@ -51,7 +52,7 @@ function renderSectionParagraphs(body) {
     .split(/\n\n+/)
     .map((part) => part.trim())
     .filter(Boolean)
-    .map((part) => `<p>${escapeHtml(part)}</p>`)
+    .map((part) => `<p>${linkifyEmails(part)}</p>`)
     .join('\n');
 }
 
@@ -94,6 +95,7 @@ function renderGenericPrivacyBody(app) {
 
         <h2>Contact</h2>
         <p>Questions about privacy for ${escapeHtml(app.name)}? Email <a href="mailto:${escapeHtml(supportEmail())}">${escapeHtml(supportEmail())}</a>.</p>
+        ${corporateContactHtml()}
   `;
 }
 
@@ -127,6 +129,7 @@ function mountAppPrivacy() {
     <section class="section" style="padding-top:0;">
       <div class="container prose support-privacy-prose">
         ${bodyHtml}
+        ${customDoc ? corporateContactHtml() : ''}
 
         <div class="hero__actions support-privacy-actions">
           <a href="/support/${escapeHtml(app.id)}.html" class="btn btn-primary">${escapeHtml(app.name)} Support →</a>

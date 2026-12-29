@@ -5,6 +5,7 @@ import {
   renderSupportAppIcon,
   supportEmail
 } from './support-hub.js';
+import { corporateContactHtml, linkifyEmails } from './contact-links.js';
 
 function renderAppHubCard(app) {
   return `
@@ -29,7 +30,7 @@ function renderFaqs(faqs) {
   return faqs.map(faq => `
     <details class="faq-item">
       <summary>${faq.question}</summary>
-      <p>${faq.answer}</p>
+      <p>${linkifyEmails(faq.answer)}</p>
     </details>
   `).join('');
 }
@@ -56,6 +57,7 @@ function mountSupportHome() {
           <h2>Contact Support</h2>
           <p>${hub.hub.contactIntro}</p>
           <p><strong>Email:</strong> <a href="mailto:${email}">${email}</a></p>
+          ${corporateContactHtml()}
           <p class="support-note">Tip: include your app name, device model, iOS/Android version, and screenshots if helpful.</p>
           <div class="hero__actions support-welcome-actions">
             <a href="mailto:${email}" class="btn btn-primary">Email Support ✉️</a>

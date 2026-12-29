@@ -2,27 +2,18 @@ import { mountShell } from './layout.js';
 import { supportEmail } from './support-hub.js';
 import site from '../data/site.json';
 import doc from '../data/terms-of-use.json';
-
-function escapeHtml(value) {
-  return String(value ?? '').replace(/[&<>"']/g, (char) => ({
-    '&': '&amp;',
-    '<': '&lt;',
-    '>': '&gt;',
-    '"': '&quot;',
-    "'": '&#039;',
-  })[char]);
-}
+import { corporateContactHtml, escapeHtml, linkifyEmails } from './contact-links.js';
 
 function renderBlocks(blocks = []) {
   return blocks.map((block) => {
     if (block.type === 'ul') {
-      const items = (block.items || []).map((item) => `<li>${escapeHtml(item)}</li>`).join('');
+      const items = (block.items || []).map((item) => `<li>${linkifyEmails(item)}</li>`).join('');
       return `<ul>${items}</ul>`;
     }
     if (block.type === 'a' && block.href) {
       return `<p><a href="${escapeHtml(block.href)}">${escapeHtml(block.text)}</a></p>`;
     }
-    return `<p>${escapeHtml(block.text)}</p>`;
+    return `<p>${linkifyEmails(block.text)}</p>`;
   }).join('\n');
 }
 
@@ -48,6 +39,7 @@ function mountTerms() {
       <div class="container prose support-privacy-prose">
         <p>${escapeHtml(doc.intro)}</p>
         ${sections}
+        ${corporateContactHtml()}
         <div class="hero__actions support-privacy-actions">
           <a href="/privacy.html" class="btn btn-primary">Privacy Policies</a>
           <a href="/support.html" class="btn btn-secondary">Support</a>

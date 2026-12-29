@@ -6,6 +6,7 @@ import {
   mailtoFeatureRequest,
   supportEmail
 } from './support-hub.js';
+import { corporateContactHtml, linkifyEmails } from './contact-links.js';
 
 function renderList(items, emptyText) {
   if (!items?.length) {
@@ -21,7 +22,7 @@ function renderFaqs(faqs) {
     <div class="faq-list">${faqs.map(faq => `
       <details class="faq-item">
         <summary>${faq.question}</summary>
-        <p>${faq.answer}</p>
+        <p>${linkifyEmails(faq.answer)}</p>
       </details>
     `).join('')}</div>
   `;
@@ -74,6 +75,7 @@ function mountAppSupport() {
           <div class="info-card">
             <h2>Get Help</h2>
             <p>Email <a href="mailto:${supportEmail()}">${supportEmail()}</a> for support with ${app.name}.</p>
+            ${corporateContactHtml()}
             <div class="hero__actions support-action-row">
               <a href="${mailtoBugReport(app)}" class="btn btn-primary">Report a Bug 🐛</a>
               <a href="${mailtoFeatureRequest(app)}" class="btn btn-secondary">Feature Request ✨</a>

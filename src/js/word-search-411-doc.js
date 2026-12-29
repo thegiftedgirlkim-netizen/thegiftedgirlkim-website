@@ -4,6 +4,7 @@ import site from '../data/site.json';
 import termsDoc from '../data/word-search-411-terms.json';
 import aiDoc from '../data/word-search-411-ai-disclosure.json';
 import licensesDoc from '../data/word-search-411-licenses.json';
+import { corporateContactHtml, escapeHtml, linkifyEmails } from './contact-links.js';
 
 const DOCS = {
   terms: termsDoc,
@@ -11,26 +12,16 @@ const DOCS = {
   licenses: licensesDoc,
 };
 
-function escapeHtml(value) {
-  return String(value ?? '').replace(/[&<>"']/g, (char) => ({
-    '&': '&amp;',
-    '<': '&lt;',
-    '>': '&gt;',
-    '"': '&quot;',
-    "'": '&#039;',
-  })[char]);
-}
-
 function renderBlocks(blocks = []) {
   return blocks.map((block) => {
     if (block.type === 'ul') {
-      const items = (block.items || []).map((item) => `<li>${escapeHtml(item)}</li>`).join('');
+      const items = (block.items || []).map((item) => `<li>${linkifyEmails(item)}</li>`).join('');
       return `<ul>${items}</ul>`;
     }
     if (block.type === 'a' && block.href) {
       return `<p><a href="${escapeHtml(block.href)}" rel="noopener noreferrer">${escapeHtml(block.text)}</a></p>`;
     }
-    return `<p>${escapeHtml(block.text)}</p>`;
+    return `<p>${linkifyEmails(block.text)}</p>`;
   }).join('\n');
 }
 
@@ -59,6 +50,7 @@ function mountWordSearchDoc() {
       <div class="container prose support-privacy-prose">
         <p>${escapeHtml(doc.intro)}</p>
         ${sections}
+        ${corporateContactHtml()}
 
         <div class="hero__actions support-privacy-actions">
           <a href="/marketing/word-search-411.html" class="btn btn-primary">Word Search 411 Overview</a>

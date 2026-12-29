@@ -1,6 +1,7 @@
 import { mountShell } from './layout.js';
 import { getSupportApp, renderSupportAppIcon } from './support-hub.js';
 import communityDoc from '../data/digital-chapel-community.json';
+import { corporateContactHtml, linkifyEmails } from './contact-links.js';
 
 function escapeHtml(value) {
   return String(value ?? '').replace(/[&<>"']/g, (char) => ({
@@ -13,13 +14,9 @@ function escapeHtml(value) {
 }
 
 function linkifyPrivacy(text) {
-  const escaped = escapeHtml(text);
-  return escaped.replace(
+  return linkifyEmails(text).replace(
     'https://thegiftedgirlkim.com/privacy/digital-chapel.html',
     '<a href="https://thegiftedgirlkim.com/privacy/digital-chapel.html" target="_blank" rel="noopener">https://thegiftedgirlkim.com/privacy/digital-chapel.html</a>',
-  ).replace(
-    'thegiftedgirlkim@gmail.com',
-    '<a href="mailto:thegiftedgirlkim@gmail.com">thegiftedgirlkim@gmail.com</a>',
   );
 }
 
@@ -62,6 +59,7 @@ function mountCommunityPage() {
       <div class="container prose support-privacy-prose">
         <p>${escapeHtml(communityDoc.intro || '')}</p>
         ${sections}
+        ${corporateContactHtml()}
 
         <div class="hero__actions support-privacy-actions">
           <a href="/support/digital-chapel.html" class="btn btn-primary">Digital Chapel Support →</a>
