@@ -91,8 +91,9 @@ export function renderFooter() {
           <div class="footer-contact">
             <p>${site.company}</p>
             <p>${site.location}</p>
-            <p><a href="tel:${site.phoneTel}">${site.phone}</a></p>
-            <p><a href="mailto:${site.corporateEmail}">${site.corporateEmail}</a></p>
+            <p>Telephone: <a href="tel:${site.phoneTel}">${site.phone}</a></p>
+            <p>Business inquiries: <a href="mailto:${site.corporateEmail}">${site.corporateEmail}</a></p>
+            <p>Customer and app support: <a href="mailto:${site.supportEmail}">${site.supportEmail}</a></p>
           </div>
           ${socialLinks.length ? `
             <div class="footer-social" aria-label="Social links">
