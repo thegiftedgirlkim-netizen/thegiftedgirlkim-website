@@ -88,6 +88,12 @@ export function renderFooter() {
           <div class="footer-brand">${site.brandShort}</div>
           <p class="footer-motto">${site.motto}</p>
           <p class="footer-tagline">${site.role}</p>
+          <div class="footer-contact">
+            <p>${site.company}</p>
+            <p>${site.location}</p>
+            <p><a href="tel:${site.phoneTel}">${site.phone}</a></p>
+            <p><a href="mailto:${site.corporateEmail}">${site.corporateEmail}</a></p>
+          </div>
           ${socialLinks.length ? `
             <div class="footer-social" aria-label="Social links">
               ${socialLinks.map(link => `<a href="${link.href}" target="_blank" rel="noopener noreferrer">${link.label} ↗</a>`).join('')}
